@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Roadsters - AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#303030",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "secondary-fixed": "#ffe088",
+                      "primary-container": "#0a0a0a",
+                      "secondary": "#e9c349",
+                      "on-background": "#e2e2e2",
+                      "inverse-primary": "#5f5e5e",
+                      "on-secondary-container": "#342800",
+                      "surface-bright": "#37393a",
+                      "on-secondary": "#3c2f00",
+                      "on-primary": "#313030",
+                      "inverse-on-surface": "#2f3131",
+                      "surface-container-high": "#282a2b",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "surface-container-highest": "#333535",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-error": "#690005",
+                      "on-surface-variant": "#c4c7c7",
+                      "primary-fixed": "#e5e2e1",
+                      "tertiary-fixed": "#e4e2e1",
+                      "error": "#ffb4ab",
+                      "on-surface": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#574500",
+                      "surface-container-low": "#1a1c1c",
+                      "surface-variant": "#333535",
+                      "tertiary-container": "#0a0a0a",
+                      "on-primary-fixed-variant": "#474646",
+                      "surface-container-lowest": "#0c0f0f",
+                      "tertiary": "#c8c6c6",
+                      "secondary-container": "#af8d11",
+                      "outline": "#8e9192",
+                      "on-primary-container": "#7b7979",
+                      "inverse-surface": "#e2e2e2",
+                      "surface-tint": "#c9c6c5",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-container": "#7a7979",
+                      "error-container": "#93000a",
+                      "on-secondary-fixed": "#241a00",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "surface-dim": "#121414",
+                      "outline-variant": "#444748",
+                      "primary": "#c9c6c5",
+                      "surface-container": "#1e2020",
+                      "on-error-container": "#ffdad6",
+                      "background": "#121414",
+                      "surface": "#121414"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "stack-lg": "32px",
+                      "section-gap": "80px",
+                      "container-max": "1440px",
+                      "unit": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Geist"
+                      ],
+                      "label-md": [
+                              "Geist"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Outfit"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .golden-glow:hover {
+            box-shadow: 0 0 15px rgba(233, 195, 73, 0.15);
+        }
+        .image-vignette {
+            box-shadow: inset 0 -100px 100px -50px #121414;
+        }
+        .bg-grid-pattern {
+            background-image: linear-gradient(to right, #2D2D2D 1px, transparent 1px), linear-gradient(to bottom, #2D2D2D 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-lg">
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface" href="#">AUTO-PEDIA</a>
+<div class="hidden md:flex items-center gap-stack-md ml-stack-lg">
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">Types</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Registry</a>
+</div>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">search</span>
+<input class="bg-[#050505] border border-outline-variant text-on-surface text-label-md font-label-md rounded-DEFAULT py-2 pl-10 pr-4 focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all w-64" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded-lg hover:brightness-110 transition-all scale-95 active:scale-90">Sign In</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-section-gap min-h-screen">
+<!-- Hero Section -->
+<section class="relative w-full h-[614px] md:h-[819px] flex items-center justify-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap mt-stack-md">
+<div class="absolute inset-0 rounded-xl overflow-hidden glass-panel">
+<img alt="Sleek silver roadster parked on a winding coastal road at sunset." class="w-full h-full object-cover opacity-70 image-vignette mix-blend-luminosity" data-alt="A low-angle shot of a sleek, aerodynamic silver roadster parked on a winding coastal road at golden hour. The setting sun reflects warmly off the car's metallic surface, emphasizing its fluid lines and open-top design. The lighting is dramatic and high-contrast, casting long shadows across the dark asphalt. The overall mood is exhilarating, premium, and sophisticated, perfectly capturing the essence of pure open-top driving pleasure in a cinematic, automotive photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlnW44HEr2t1EKvATlGqkFDLOmqWkQp2SnRWNcZyTeHdkZso6lq0Qri1tPoEpB5gA-IBSwbUGWWhHzPiP8HAtxBgxMyYWlpE5TI-a8l_ls8D3tzBUC95XQL4ODMVzMk2bjuK29B4KH4PRHDmz0wz16pek3sccL0ADyPIL6b7w8J5Ti8Nzj-t7YeYhzvkMLpM5_ZzjKkTeb1mviGbGlsen2sRhIBQaWuJjK-iatj0PPO2kIbkp80U0xz5psAx9Gl0FIZKMXBXWrfg8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center max-w-3xl px-stack-lg">
+<span class="inline-block bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-DEFAULT mb-stack-md border border-outline-variant">BODY TYPE</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-stack-md">Roadsters</h1>
+<p class="font-body-md text-body-lg text-on-surface-variant max-w-2xl mx-auto">Pure, open-top driving pleasure designed for two. Engineered for engagement, style, and agility on weekend escapes and spirited drives.</p>
+</div>
+</section>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto space-y-section-gap">
+<!-- Analysis Bento Grid -->
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">Type Analysis</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-panel p-stack-lg rounded-xl flex flex-col golden-glow transition-all">
+<div class="flex items-center gap-stack-sm mb-stack-md text-secondary">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Pros</h3>
+</div>
+<ul class="space-y-stack-sm font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-secondary text-[20px]">check</span> Unmatched driver engagement and feel</li>
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-secondary text-[20px]">check</span> Timeless, head-turning style</li>
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-secondary text-[20px]">check</span> Superior agility due to low weight</li>
+</ul>
+</div>
+<div class="glass-panel p-stack-lg rounded-xl flex flex-col golden-glow transition-all">
+<div class="flex items-center gap-stack-sm mb-stack-md text-error">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">do_not_disturb_on</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Cons</h3>
+</div>
+<ul class="space-y-stack-sm font-body-md text-body-md text-on-surface-variant flex-grow">
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-outline text-[20px]">close</span> Limited daily practicality</li>
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-outline text-[20px]">close</span> Increased cabin noise levels</li>
+<li class="flex items-start gap-stack-sm"><span class="material-symbols-outlined text-outline text-[20px]">close</span> Minimal cargo space for luggage</li>
+</ul>
+</div>
+<div class="glass-panel p-stack-lg rounded-xl flex flex-col justify-between golden-glow transition-all bg-[#0A0A0A] relative overflow-hidden">
+<div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-stack-sm mb-stack-md text-secondary">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">route</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Primary Purpose</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">The roadster is not built for errands. It is engineered for the pure joy of movement. Weekend escapes, canyon carving, and coastal cruising are where these machines truly shine, prioritizing sensory experience over utility.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Best in Segment -->
+<section>
+<div class="flex justify-between items-end mb-stack-lg border-b border-[#2D2D2D] pb-stack-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Best in Segment</h2>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Benchmark Models</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Car Card 1 -->
+<div class="glass-panel rounded-xl overflow-hidden group cursor-pointer golden-glow transition-all flex flex-col">
+<div class="h-48 relative overflow-hidden bg-[#050505]">
+<img alt="Red Mazda MX-5 Miata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="A vivid red Mazda MX-5 Miata roadster photographed in a sleek, dark studio environment. The car is angled to highlight its compact proportions and soft curves, illuminated by sharp overhead light panels that reflect off the glossy paint. The background is deep obsidian black, emphasizing the vibrant red and metallic silver accents of the wheels. The aesthetic is modern, clean, and highly technical." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKbWAB6mkExhmFaLkTtGT-2EFYaznz-L2_nRFbtxrm9qqiNwFI7IK8PB24h1-kbzpsYHfCV46gQu_JS5Ry64mBfOp2HwjNrfy2ATb-Oi0Q7mmS9fTLh_KdIM0mIdRAIHfnPmBTBe4GWwupy2MWegUMicxbobVMfBIIyh5yeXiHezjiPLl6buapgmUXCciB_cOXiTokkTiDT95hWU2oSJXzaR7pmChb7T7BckrmWpV7Qgk5QopLJwWsnBJleP2-VVYt1_3wFMzwnvs"/>
+</div>
+<div class="p-stack-md flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Mazda MX-5</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mb-stack-md">The Accessible Icon</p>
+</div>
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">Engine</span>
+<span class="block font-body-md text-body-md text-secondary">2.0L I4</span>
+</div>
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">Weight</span>
+<span class="block font-body-md text-body-md text-secondary">~2,341 lbs</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Car Card 2 -->
+<div class="glass-panel rounded-xl overflow-hidden group cursor-pointer golden-glow transition-all flex flex-col">
+<div class="h-48 relative overflow-hidden bg-[#050505]">
+<img alt="Yellow Porsche 718 Boxster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="A dynamic shot of a bright yellow Porsche 718 Boxster driving on a dark, wet mountain road. The car is in sharp focus while the background is slightly blurred to convey motion. The lighting highlights the muscular rear haunches and the mid-engine layout design cues. The scene is lit by dim, cool ambient light, contrasting with the warm, glowing taillights and the striking yellow paint, creating a moody, premium automotive atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFAa_xTNxvus0tMZmUG-TrXjb6ARgpOZP8M_iKaFGbSqBLpdvu36WpHOx9J_sEy4S6EDW-56TRFjWIDlYv6UyJi78iJJKzsBIf74LXSqJWmoJoJwEQsnwfVL-dfML7iGMH8lfeqjepPqAbbNBGW8tYu9ZbEBEVPEa45TwfhKcE77PDpbSZTn0E8i3CDUPFkWQnp6V9TljikIVJWT3E-ysWHmti_8AH-xQrmLWblXzqvXn6wyApJmg4qr4evBBS3GYvl0t-seTvm_E"/>
+</div>
+<div class="p-stack-md flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Porsche 718 Boxster</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mb-stack-md">Mid-Engine Perfection</p>
+</div>
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">Engine</span>
+<span class="block font-body-md text-body-md text-secondary">2.0L Flat-4 Turbo</span>
+</div>
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">0-60 mph</span>
+<span class="block font-body-md text-body-md text-secondary">4.9s</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Car Card 3 -->
+<div class="glass-panel rounded-xl overflow-hidden group cursor-pointer golden-glow transition-all flex flex-col">
+<div class="h-48 relative overflow-hidden bg-[#050505]">
+<img alt="White BMW Z4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="A sleek white BMW Z4 parked in front of a modern, brutalist concrete structure. The long hood and short rear deck classic roadster proportions are clearly visible from this profile angle. The lighting is soft, diffused daylight, creating smooth gradients on the car's sculpted surfaces. The minimalist background of grey concrete and deep black shadows emphasizes the car's aggressive yet refined styling, consistent with a high-end, luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJwkfCQbdU4nH7Tk2MzO-mrMsDdkfjjNXhHuks1Q0Bg7iy2KTvc-SK38A99_uInpzB4tj7dAF-rqWFj7kqMqvvaNq-4JOccxf52rUL8TDArgxlYBMvcHgqJ6mfRH8ZpKPoEDi0KP_anEN-F_ifjIDYpKhcqxypIKTW3VCnLaHSUwjJoacsjV0w6FpjDNDTyNzruvcMkuOrH_s4qfC6MvXaFw-4oBZaRpGvi3VM-0cp5oTeTrrIpBBzUzBWD2phi9h99gtD-CeYD0g"/>
+</div>
+<div class="p-stack-md flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">BMW Z4</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mb-stack-md">The Grand Tourer</p>
+</div>
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">Engine</span>
+<span class="block font-body-md text-body-md text-secondary">3.0L I6 Turbo</span>
+</div>
+<div class="bg-[#1A1A1A] p-2 rounded-DEFAULT border border-[#2D2D2D]">
+<span class="block font-label-sm text-label-sm text-outline uppercase">Power</span>
+<span class="block font-body-md text-body-md text-secondary">382 hp</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full relative bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<span class="font-title-lg text-title-lg font-bold text-on-surface block mb-stack-sm">AUTO-PEDIA</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+<div class="col-span-1 md:col-span-2 flex flex-wrap gap-x-stack-lg gap-y-stack-sm md:justify-end">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

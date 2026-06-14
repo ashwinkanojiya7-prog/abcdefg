@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ferrari | AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#5f5e5e",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface": "#121414",
+                        "surface-bright": "#37393a",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e2e2e2",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#7b7979",
+                        "primary-fixed": "#e5e2e1",
+                        "outline-variant": "#444748",
+                        "on-surface-variant": "#c4c7c7",
+                        "tertiary-container": "#0a0a0a",
+                        "surface-container-low": "#1a1c1c",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-high": "#282a2b",
+                        "on-tertiary": "#303030",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#342800",
+                        "surface-container": "#1e2020",
+                        "outline": "#8e9192",
+                        "tertiary": "#c8c6c6",
+                        "background": "#121414",
+                        "secondary-container": "#af8d11",
+                        "on-secondary": "#3c2f00",
+                        "surface-container-highest": "#333535",
+                        "on-background": "#e2e2e2",
+                        "on-tertiary-container": "#7a7979",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#c9c6c5",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-variant": "#333535",
+                        "primary": "#c9c6c5",
+                        "primary-container": "#0a0a0a",
+                        "on-surface": "#e2e2e2",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-primary": "#313030",
+                        "surface-container-lowest": "#0c0f0f",
+                        "secondary": "#e9c349",
+                        "surface-dim": "#121414",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-on-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#c8c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "section-gap": "80px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "title-lg": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "display-lg": ["Outfit"],
+                        "label-md": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Outfit"],
+                        "label-sm": ["Geist"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0A0A0A;
+            color: #e2e2e2;
+        }
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(45, 45, 45, 1);
+            border-right: 1px solid rgba(45, 45, 45, 1);
+            border-bottom: 1px solid rgba(45, 45, 45, 1);
+        }
+        .gold-glow:hover {
+            box-shadow: 0 0 15px rgba(233, 195, 73, 0.15);
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #e9c349 0%, #af8d11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .image-vignette::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(to top, #0A0A0A 0%, transparent 100%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar from Shared Components -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-sm shadow-[0_0_20px_rgba(233,195,73,0.15)] hidden md:block">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface">AUTO-PEDIA</div>
+<ul class="flex space-x-8">
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Types</a></li>
+<li><a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">Brands</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Heritage</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Registry</a></li>
+</ul>
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="search">search</span>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-4 py-2 rounded scale-95 active:scale-90 transition-transform">Sign In</button>
+</div>
+</div>
+</nav>
+<!-- Mobile Top Header (Fallback for structural mandate) -->
+<header class="md:hidden fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 flex justify-center items-center h-16">
+<div class="font-title-lg text-title-lg font-bold tracking-tighter text-on-surface">AUTO-PEDIA</div>
+</header>
+<main class="pt-20 md:pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] w-full flex items-end pb-16 px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-80" data-alt="A striking cinematic photograph of a classic red Ferrari parked in a minimalist, high-contrast dark studio. The lighting is dramatic, highlighting the sleek curves and reflective surface of the car against pitch-black shadows. The mood is powerful and luxurious, emphasizing automotive engineering excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSvD9dMnwm0lwKo7Vmhil8ScwqL7CKPtAUO5qV0NuMKLJufoQBK5rFFSBYq6ij81pGy35cG5JRSh7bjZtjF05aiVdRtKh6tKwFqog1jEmXe5wT_0XqZslsbMevB1YNk6aIpIS2zERYOHmMZYAg4kyqecjJS_Kvr96fneb_TngECJXVdo8emDHo0ksCX0UxPfQgn48Qcu3mniserutr-gyMXC16DMFRAf4-egQBTS-twjyKEDjOiUKuTfZbxIf7NaYlpAauuMQt35Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/50 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-8">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-4">Founded 1939</span>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-2">Ferrari</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">The ultimate symbol of Italian excellence, racing pedigree, and uncompromising performance. Engineered in Maranello.</p>
+</div>
+<div class="md:col-span-4 flex justify-start md:justify-end mt-8 md:mt-0">
+<div class="glass-panel p-6 rounded-lg border-l-4 border-l-secondary">
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-1">Headquarters</div>
+<div class="font-title-lg text-title-lg text-on-surface flex items-center">
+<span class="material-symbols-outlined mr-2 text-secondary text-sm">location_on</span>
+                            Maranello, Italy
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Milestones -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center justify-between mb-12 border-b border-surface-variant pb-4">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Milestones</h2>
+<span class="material-symbols-outlined text-secondary text-3xl">flag</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-panel p-8 rounded-xl gold-glow transition-all duration-300">
+<div class="font-headline-md text-headline-md text-secondary mb-2">1947</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">First Car</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">The 125 S was the first vehicle to bear the Ferrari badge, setting the stage for decades of innovation.</p>
+</div>
+<div class="glass-panel p-8 rounded-xl gold-glow transition-all duration-300">
+<div class="font-headline-md text-headline-md text-secondary mb-2">16</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Constructors' Titles</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">A record-holding dominance in Formula 1, proving their engineering supremacy on the global stage.</p>
+</div>
+<div class="glass-panel p-8 rounded-xl gold-glow transition-all duration-300">
+<div class="font-headline-md text-headline-md text-secondary mb-2">1987</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Launch of the F40</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Created to celebrate the 40th anniversary, it remains one of the most iconic supercars ever built.</p>
+</div>
+</div>
+</section>
+<!-- Best Models Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low border-y border-surface-variant">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-12">Icons of Maranello</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[600px]">
+<!-- F40 (Large Span) -->
+<div class="md:col-span-2 md:row-span-2 relative rounded-xl overflow-hidden group">
+<img alt="Ferrari F40" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dramatic low-angle shot of a classic red Ferrari F40 on a dark, wet tarmac. The background is pure black, with a single overhead spotlight illuminating the sharp, aggressive lines and iconic rear wing. The mood is intense, highlighting the raw performance aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8xbQOWwlN4ygPLw8bhM-TMEdwl6IngMO8b-1x-ojojn3SGYSh1cqyAvEEggDE_lfR3RfBbiZI8nE98mLIwICItV9duhFgXP7OVYNPEOX9GoF83wBmHHGBLmTckWMU8C5uubKe-24SV7weJeYUsBdy0UJjTCe4rnsq4iUnvJawVkLJK6P3Rlqjc9M1FC8i3C7ys1SP35e9xzjLcoY17piHuHp4g7iK0pn6Tc3tBMKli7cMcyBNTdTT3yYmDOfua3A4G_zUsfp-7q4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">F40</h3>
+<p class="font-label-md text-label-md text-secondary">The Ultimate Analog Supercar</p>
+</div>
+<span class="bg-surface p-2 rounded-full border border-surface-variant"><span class="material-symbols-outlined text-on-surface">arrow_forward</span></span>
+</div>
+</div>
+</div>
+<!-- LaFerrari -->
+<div class="md:col-span-2 relative rounded-xl overflow-hidden group h-64 md:h-auto">
+<img alt="LaFerrari" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-contrast profile shot of a modern hybrid Ferrari hypercar in a dark studio setting. The metallic red paint gleams under precise, linear lighting, emphasizing its aerodynamic design. The scene conveys advanced hybrid technology and elite luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqVXWtcnjTsemRPJ1Q67fRfXQ5WWUdNMYlD9Pye6rq3pAS7PjaAZr_WMHmNBKCFVs5OVRPiXzVCEmeWH_m5HhxANKhsz7duoGa5fa5rZPfu8afN4U8Njp_JBsDXXihl8ExijQXywNl9WmmOeaJetW1Uax1cuOYz-974GneoXxCMMEvcG9qS3RLCssPmMUu_6PzH6rQj_HOVCuAWhpcrQ6DLCgumvgh5i3xkJwrJVVbUOtjm_6vE6lb44-7-mxhvp0OR95a2XplLmE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="font-title-lg text-title-lg text-on-surface">LaFerrari</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">Hybrid Hypercar Era</p>
+</div>
+</div>
+<!-- 250 GTO -->
+<div class="relative rounded-xl overflow-hidden group h-48 md:h-auto">
+<div class="absolute inset-0 bg-surface-bright flex flex-col justify-center p-6">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">250 GTO</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">The most valuable collector car in history.</p>
+<span class="font-label-sm text-label-sm text-secondary uppercase">View Registry</span>
+</div>
+</div>
+<!-- 458 Italia / Daytona SP3 -->
+<div class="relative rounded-xl overflow-hidden group h-48 md:h-auto">
+<img alt="Ferrari Details" class="w-full h-full object-cover" data-alt="A macro shot of a sleek brushed aluminum Ferrari badge set against a dark, matte carbon fiber texture. The lighting is precise, creating a premium metallic sheen that signifies high-end engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtc9m0Ce8SLUZsNaM8UJe_XUwk7WOgzltZEOOMcLHEb3BgI47C6-a95qX81yeEuwsuGelzi-KCTMRjeoZO6UwbcI-NJZ2EM59Ow1XFTcImh8kFM--wqmEUpykniyLPkEhB0K5YrqFI6Q4MELJo3Nflr55N5o98YLFZqxMQapXvUEc_W01aQ1WbAX_ckJ-KiEIraQ1XtrhWKxT3wK-nmXkztd54stAOIWusZSQNgvAB2R4Prk2qlAszKJx_zoUsfwwmWmlqhmeXmFA"/>
+<div class="absolute inset-0 bg-black/60 flex items-center justify-center backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="text-center">
+<span class="material-symbols-outlined text-secondary text-3xl mb-2">collections</span>
+<div class="font-label-md text-label-md text-on-surface">View All Models</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Features -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-12 text-center">Engineering DNA</h2>
+<div class="flex flex-col md:flex-row gap-8 justify-center">
+<div class="glass-panel p-6 rounded-lg flex-1 border-t-2 border-t-secondary">
+<div class="flex items-center mb-4">
+<span class="material-symbols-outlined text-secondary mr-3" data-weight="fill">speed</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">V12 Engines</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">The atmospheric symphony of the naturally aspirated V12 remains the beating heart of their flagship models.</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded">Naturally Aspirated</span>
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded">High RPM</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-lg flex-1 border-t-2 border-t-error">
+<div class="flex items-center mb-4">
+<span class="material-symbols-outlined text-error mr-3" data-weight="fill">palette</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">'Rosso Corsa'</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">The unmistakable national racing color of Italy, synonymous with the brand's identity worldwide.</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded">Heritage Color</span>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-lg flex-1 border-t-2 border-t-primary">
+<div class="flex items-center mb-4">
+<span class="material-symbols-outlined text-primary mr-3" data-weight="fill">memory</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Racing-Derived Tech</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Active aerodynamics, advanced traction control, and materials pioneered on the F1 circuit.</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded">F1 DNA</span>
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-3 py-1 rounded">Aero</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from Shared Components -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto flat no shadows">
+<div class="md:col-span-1">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-4">AUTO-PEDIA</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    © 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.
+                </p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-8 justify-start md:justify-end">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Limousines | AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#303030",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "secondary-fixed": "#ffe088",
+                        "primary-container": "#0a0a0a",
+                        "secondary": "#e9c349",
+                        "on-background": "#e2e2e2",
+                        "inverse-primary": "#5f5e5e",
+                        "on-secondary-container": "#342800",
+                        "surface-bright": "#37393a",
+                        "on-secondary": "#3c2f00",
+                        "on-primary": "#313030",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-container-high": "#282a2b",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-container-highest": "#333535",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#c4c7c7",
+                        "primary-fixed": "#e5e2e1",
+                        "tertiary-fixed": "#e4e2e1",
+                        "error": "#ffb4ab",
+                        "on-surface": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#574500",
+                        "surface-container-low": "#1a1c1c",
+                        "surface-variant": "#333535",
+                        "tertiary-container": "#0a0a0a",
+                        "on-primary-fixed-variant": "#474646",
+                        "surface-container-lowest": "#0c0f0f",
+                        "tertiary": "#c8c6c6",
+                        "secondary-container": "#af8d11",
+                        "outline": "#8e9192",
+                        "on-primary-container": "#7b7979",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-tint": "#c9c6c5",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary-container": "#7a7979",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed": "#241a00",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "surface-dim": "#121414",
+                        "outline-variant": "#444748",
+                        "primary": "#c9c6c5",
+                        "surface-container": "#1e2020",
+                        "on-error-container": "#ffdad6",
+                        "background": "#121414",
+                        "surface": "#121414"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "section-gap": "80px",
+                        "container-max": "1440px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Geist"],
+                        "label-md": ["Geist"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "display-lg": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "body-lg": ["Inter"],
+                        "title-lg": ["Outfit"],
+                        "headline-lg": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; color: #e2e2e2; }
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-left: 1px solid rgba(255,255,255,0.05);
+        }
+        .vignette-bottom {
+            background: linear-gradient(to top, rgba(10,10,10,1) 0%, rgba(10,10,10,0) 100%);
+        }
+        .text-glow-gold {
+            text-shadow: 0 0 15px rgba(233, 195, 73, 0.3);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased overflow-x-hidden selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-lg">
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface hover:text-secondary transition-colors duration-300" href="#">AUTO-PEDIA</a>
+<div class="hidden md:flex gap-gutter">
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Types</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Brands</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Registry</a>
+</div>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="hidden md:flex items-center justify-center w-10 h-10 rounded-full hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-on-surface">search</span>
+</button>
+<button class="font-label-md text-label-md text-black bg-secondary px-6 py-2 rounded scale-95 active:scale-90 transition-transform hover:brightness-110">Sign In</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover object-center opacity-60" data-alt="A cinematic, low-angle shot of a sleek, black ultra-luxury limousine parked in front of a modern, minimalist architectural masterpiece at twilight. The scene is illuminated by subtle, warm streetlights reflecting off the perfectly polished obsidian paint. The overall mood is stately, exclusive, and highly premium, matching a dark-mode luxury automotive aesthetic with high contrast and deep shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR6MLCa0aUZGPWIfuanXRi9TeM2oLIkBI8VXSMA8mK9qjQDdk999aewl48tviorQSOM5HwllC7eP5HT1jPEk9Fwnq_CIDokp_AFFZqCNewaPhMXwxLvyM-RGF-bhjppCUZxJFKdqL-gXX00_TsFJ-L9zUGQOL8XPHxwi9YGFuNTZTkNzPEEnQYpzOS3seS7tKGNTopgSCvkBN_q2AnpoCmELpnX4QiPkXx-rYaCYk9UT29cSDo6rF1B7oe84ATcHiB2oKREmaKOfQ"/>
+<div class="absolute inset-0 vignette-bottom"></div>
+</div>
+<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-section-gap">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 mb-stack-md bg-[#2D2D2D] font-label-sm text-label-sm text-on-surface rounded">VEHICLE TYPE</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-stack-md text-glow-gold">Limousine</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        The ultimate expression of chauffeured luxury and privacy. Engineered for absolute comfort, offering a sanctuary of state-of-the-art technology and unmatched prestige for VIP transport and executive travel.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Details Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Pros -->
+<div class="glass-panel p-stack-lg rounded-lg border border-[#2D2D2D] flex flex-col gap-stack-md">
+<div class="flex items-center gap-stack-sm text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<h3 class="font-title-lg text-title-lg">Advantages</h3>
+</div>
+<ul class="space-y-stack-sm font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2"><span class="text-secondary">•</span> Unrivaled passenger comfort</li>
+<li class="flex items-start gap-2"><span class="text-secondary">•</span> State-of-the-art rear cabin technology</li>
+<li class="flex items-start gap-2"><span class="text-secondary">•</span> Ultimate road presence and prestige</li>
+<li class="flex items-start gap-2"><span class="text-secondary">•</span> Complete acoustic isolation</li>
+</ul>
+</div>
+<!-- Purpose -->
+<div class="glass-panel p-stack-lg rounded-lg border border-[#2D2D2D] flex flex-col gap-stack-md md:col-span-1 bg-[url('https://images.unsplash.com/photo-1549416878-b9ca95e1ebbf?q=80&amp;w=2831&amp;auto=format&amp;fit=crop')] bg-cover bg-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-[#0A0A0A]/80 group-hover:bg-[#0A0A0A]/60 transition-colors duration-500"></div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">star</span>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Primary Purpose</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Designed exclusively for VIP transport, executive travel, and high-security convoys where the rear seat experience supersedes driving dynamics.</p>
+</div>
+</div>
+</div>
+<!-- Cons -->
+<div class="glass-panel p-stack-lg rounded-lg border border-[#2D2D2D] flex flex-col gap-stack-md">
+<div class="flex items-center gap-stack-sm text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">remove_circle</span>
+<h3 class="font-title-lg text-title-lg">Trade-offs</h3>
+</div>
+<ul class="space-y-stack-sm font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2"><span>•</span> Severely limited maneuverability</li>
+<li class="flex items-start gap-2"><span>•</span> Exorbitant acquisition and running costs</li>
+<li class="flex items-start gap-2"><span>•</span> Complex parking logistics</li>
+<li class="flex items-start gap-2"><span>•</span> Requires specialized chauffeuring</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Best in Segment -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-[#2D2D2D]">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg text-glow-gold">Best in Segment</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="glass-panel rounded-lg overflow-hidden border border-[#2D2D2D] group">
+<div class="h-64 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up shot of the iconic Spirit of Ecstasy hood ornament on a deep black Rolls-Royce Phantom, gleaming under studio lighting. The background is a soft, dark gray blur. The aesthetic is extremely high-end, focusing on the meticulous craftsmanship and metallic gold reflections, embodying automotive royalty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeCjh36r36df2XUVMJXfp1APWQILDy2hFxglBcMCXdjr5z5KiwdT7ej3cCNPdN3qTYLsiuLZUdirTlLqcxS176JXql6tvxxL4U4unqz-Ndy3yVYSmeEbk43Pa1Ll1zlBBdXXUZfPvOddv9DPzhBfXl47i2JloSVx9MWfgFTguLxhNqQfxVnQsrMKVN4igq94lpXkynCHPzuCAdD2SiKHH0Kw2RbVTN2f-eazlqtoHHb_FilPiiptu1WYPvFiVAbvotT5-hrxLOCbY"/>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-[#0A0A0A] to-transparent"></div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Rolls-Royce Phantom EWB</h3>
+<p class="font-label-sm text-label-sm text-secondary tracking-widest mb-stack-md">THE PINNACLE</p>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Engine</span>
+<span class="font-label-md text-label-md text-on-surface">6.75L Twin-Turbo V12</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Length</span>
+<span class="font-label-md text-label-md text-on-surface">5,982 mm</span>
+</div>
+<div class="flex justify-between pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Feature</span>
+<span class="font-label-md text-label-md text-secondary">Privacy Suite</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-panel rounded-lg overflow-hidden border border-[#2D2D2D] group">
+<div class="h-64 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="The luxurious interior rear cabin of a Mercedes-Maybach, featuring quilted white leather seats, ambient blue lighting, and champagne flutes resting on a polished wood console. The shot highlights the opulent materials and technological integration in a dark, moody environment, emphasizing supreme comfort and executive styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6h9MFojyXEVRrhHvshHHUwlLO482_0Daq5YP54YgqTqxMRYT6f2n2fZnN04Mhal_feOJauYln6niDWDTT44bp72rW_YghOL9DIruwdITui6l0H-POUt4vB2jo0e3QSYc8ZDsPOHxA1vjmqvNYyOwg5T95brNocQhzSJIRAkO8XWV5huRSz27p5Px0QfFtwmqqSchJG8E3J_3vdmaif-FOdMLU-3C4AqEioGFuxlI2yKU0jQ_Twc02f3JNDFlOMN0W9VmD6FwjwOQ"/>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-[#0A0A0A] to-transparent"></div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Mercedes-Maybach S-Class</h3>
+<p class="font-label-sm text-label-sm text-secondary tracking-widest mb-stack-md">TECH &amp; COMFORT</p>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Engine</span>
+<span class="font-label-md text-label-md text-on-surface">6.0L Biturbo V12 (S 680)</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Length</span>
+<span class="font-label-md text-label-md text-on-surface">5,469 mm</span>
+</div>
+<div class="flex justify-between pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Feature</span>
+<span class="font-label-md text-label-md text-secondary">Executive Rear Seating</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-panel rounded-lg overflow-hidden border border-[#2D2D2D] group md:col-span-2 lg:col-span-1">
+<div class="h-64 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A majestic Bentley Mulsanne finished in a deep metallic gray, driving smoothly along a deserted mountain road at dusk. The vehicle's imposing grille and classic proportions are highlighted by the fading light. The image conveys grand touring capability combined with immense prestige in a dark, atmospheric setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDspZj_QemG9ujj1rAMm_PGRJs02CqJdJK6NQUTHaWZgImiRdzbe6l16cBZOhMRf4uIJUxEN0FZFvVa2xYRTftsPKRN-VG2_wzj4zvTWjm3_wQrjyCDkk5aCNSjJaZyHunQ4d_d65AwhmVPAhnBKS7wZHveYOH6KBTipiaKQs8QmkZR1xTeEFmBjdeVH0Da1-GJuoOLoZdZ8MrDHV-WtYfftmFinNIoZ2xmlPHgcxSA7-HSbhfE8hZ_FQz1UiUpzxgT_5voZV27dNY"/>
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-[#0A0A0A] to-transparent"></div>
+</div>
+<div class="p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Bentley Mulsanne</h3>
+<p class="font-label-sm text-label-sm text-secondary tracking-widest mb-stack-md">GRAND TOURING</p>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Engine</span>
+<span class="font-label-md text-label-md text-on-surface">6.75L Twin-Turbo V8</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Length</span>
+<span class="font-label-md text-label-md text-on-surface">5,575 mm</span>
+</div>
+<div class="flex justify-between pb-1">
+<span class="font-label-md text-label-md text-on-surface-variant">Feature</span>
+<span class="font-label-md text-label-md text-secondary">Bespoke Mulliner Options</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px] border-t border-[#2D2D2D]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<a class="font-title-lg text-title-lg font-bold text-on-surface block mb-stack-sm" href="#">AUTO-PEDIA</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-stack-md md:justify-end items-start pt-2">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rolls-Royce: The Best Car in the World</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#303030",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "secondary-fixed": "#ffe088",
+                      "primary-container": "#0a0a0a",
+                      "secondary": "#e9c349",
+                      "on-background": "#e2e2e2",
+                      "inverse-primary": "#5f5e5e",
+                      "on-secondary-container": "#342800",
+                      "surface-bright": "#37393a",
+                      "on-secondary": "#3c2f00",
+                      "on-primary": "#313030",
+                      "inverse-on-surface": "#2f3131",
+                      "surface-container-high": "#282a2b",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "surface-container-highest": "#333535",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-error": "#690005",
+                      "on-surface-variant": "#c4c7c7",
+                      "primary-fixed": "#e5e2e1",
+                      "tertiary-fixed": "#e4e2e1",
+                      "error": "#ffb4ab",
+                      "on-surface": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#574500",
+                      "surface-container-low": "#1a1c1c",
+                      "surface-variant": "#333535",
+                      "tertiary-container": "#0a0a0a",
+                      "on-primary-fixed-variant": "#474646",
+                      "surface-container-lowest": "#0c0f0f",
+                      "tertiary": "#c8c6c6",
+                      "secondary-container": "#af8d11",
+                      "outline": "#8e9192",
+                      "on-primary-container": "#7b7979",
+                      "inverse-surface": "#e2e2e2",
+                      "surface-tint": "#c9c6c5",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-container": "#7a7979",
+                      "error-container": "#93000a",
+                      "on-secondary-fixed": "#241a00",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "surface-dim": "#121414",
+                      "outline-variant": "#444748",
+                      "primary": "#c9c6c5",
+                      "surface-container": "#1e2020",
+                      "on-error-container": "#ffdad6",
+                      "background": "#121414",
+                      "surface": "#121414"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "stack-lg": "32px",
+                      "section-gap": "80px",
+                      "container-max": "1440px",
+                      "unit": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Geist"
+                      ],
+                      "label-md": [
+                              "Geist"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Outfit"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Base styles inherited from config */
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Custom premium animations & effects */
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid theme('colors.surface-variant');
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gold-glow:hover {
+            box-shadow: 0 0 30px rgba(233, 195, 73, 0.15);
+            border-color: rgba(233, 195, 73, 0.3);
+        }
+
+        .gold-text-gradient {
+            background: linear-gradient(to right, theme('colors.secondary'), #fff6d9, theme('colors.secondary'));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .image-vignette::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, transparent 30%, theme('colors.background') 100%);
+            pointer-events: none;
+        }
+
+        .bottom-fade::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(to top, theme('colors.background'), transparent);
+            pointer-events: none;
+        }
+
+        /* Velvet texture simulation */
+        .velvet-bg {
+            background-image: 
+                radial-gradient(ellipse at 50% 0%, rgba(26, 26, 26, 0.8) 0%, theme('colors.background') 100%),
+                url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+
+        /* Slow pan animation for hero */
+        @keyframes slowPan {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .hero-pan {
+            animation: slowPan 30s ease-in-out infinite;
+            background-size: 110% auto;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface overflow-x-hidden antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)] transition-all duration-300" id="mainNav">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface" href="#">AUTO-PEDIA</a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Types</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Brands</a>
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Registry</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-stack-md">
+<button class="hidden md:flex font-label-md text-label-md text-primary-container bg-secondary px-6 py-2 rounded-lg hover:brightness-110 transition-all duration-300">Sign In</button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-[921px] flex items-end pb-section-gap pt-[120px] velvet-bg" data-alt="A hyper-realistic, cinematic shot of a modern Rolls-Royce Phantom parked on a wet cobblestone street at dusk. The scene is illuminated by dramatic, moody street lighting that highlights the car's flawless, deep black paint and the iconic silver Spirit of Ecstasy hood ornament. The overall aesthetic is ultra-luxurious, dark, and brooding, with subtle golden reflections dancing across the metallic surfaces, embodying the 'Best Car in the World' theme." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8tqeoRZgTReOU5wlQh9m9fx0ySKQvp9MnXj3GWw5AEPf99SmNYTV12M2KNdyd2_5x79NbPlZtTtc1oLvy6gTcS_H3K8l_QhcQ-0c1vwbigfeN6J2EewTCDVTKJlYgQd3xl3safSHL333usFSby4z4KwgtsZg7BSowT75k14Yr837QAX6bID222-OVhzvYDbp_D0PAtk6KW5K5L3pAV5qX7QHYpoG4k9hfhCHYcC9zTPaj_tFcBersx5RfgKOPBWIAcNKvQXPlW0c'); background-size: cover; background-position: center; background-blend-mode: overlay;">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_30%,#121414_100%)]"></div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 flex flex-col gap-stack-lg">
+<div class="inline-flex items-center gap-2">
+<span class="w-8 h-[1px] bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">The Pinnacle of Motoring</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface">
+                    Rolls-Royce:<br/>
+<span class="gold-text-gradient">The Best Car in the World</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    A legacy forged in an uncompromising pursuit of perfection. Since 1906, Rolls-Royce has defined the zenith of automotive luxury, blending engineering supremacy with bespoke artisanship.
+                </p>
+<div class="flex items-center gap-stack-md pt-stack-md">
+<button class="font-label-md text-label-md text-primary-container bg-secondary px-8 py-4 rounded-lg hover:brightness-110 transition-all duration-300 flex items-center gap-2">
+                        Explore the Legend
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Sections -->
+<main class="w-full">
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px] mt-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="md:col-span-1 flex flex-col gap-stack-md">
+<span class="font-title-lg text-title-lg font-bold text-on-surface">AUTO-PEDIA</span>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80 mt-auto">
+                        © 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.
+                    </p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-md justify-start md:justify-end items-end">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Simple scroll effect for top nav
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('mainNav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-[rgba(26,26,26,0.95)]');
+                nav.classList.remove('bg-[rgba(45,45,45,0.7)]');
+            } else {
+                nav.classList.add('bg-[rgba(45,45,45,0.7)]');
+                nav.classList.remove('bg-[rgba(26,26,26,0.95)]');
+            }
+        });
+    </script>
+</body></html>

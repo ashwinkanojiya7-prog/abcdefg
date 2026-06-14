@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUTO-PEDIA | Sport Utility Vehicles (SUV)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#5f5e5e",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface": "#121414",
+                        "surface-bright": "#37393a",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e2e2e2",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#7b7979",
+                        "primary-fixed": "#e5e2e1",
+                        "outline-variant": "#444748",
+                        "on-surface-variant": "#c4c7c7",
+                        "tertiary-container": "#0a0a0a",
+                        "surface-container-low": "#1a1c1c",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-high": "#282a2b",
+                        "on-tertiary": "#303030",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#342800",
+                        "surface-container": "#1e2020",
+                        "outline": "#8e9192",
+                        "tertiary": "#c8c6c6",
+                        "background": "#121414",
+                        "secondary-container": "#af8d11",
+                        "on-secondary": "#3c2f00",
+                        "surface-container-highest": "#333535",
+                        "on-background": "#e2e2e2",
+                        "on-tertiary-container": "#7a7979",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#c9c6c5",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-variant": "#333535",
+                        "primary": "#c9c6c5",
+                        "primary-container": "#0a0a0a",
+                        "on-surface": "#e2e2e2",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-primary": "#313030",
+                        "surface-container-lowest": "#0c0f0f",
+                        "secondary": "#e9c349",
+                        "surface-dim": "#121414",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-on-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#c8c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "section-gap": "80px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "title-lg": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "display-lg": ["Outfit"],
+                        "label-md": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Outfit"],
+                        "label-sm": ["Geist"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(233, 195, 73, 0.3);
+        }
+        .carbon-texture {
+            background-color: #121414;
+            background-image: radial-gradient(#282a2b 1px, transparent 1px);
+            background-size: 4px 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface">
+                AUTO-PEDIA
+            </div>
+<div class="hidden md:flex space-x-8">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-label-md text-label-md hover:text-secondary transition-colors duration-300" href="#">Types</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-300" href="#">Registry</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="text-on-surface-variant hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded font-label-md text-label-md hover:brightness-110 scale-95 active:scale-90 transition-all duration-300">
+                    Sign In
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-section-gap min-h-screen">
+<!-- Hero Section -->
+<section class="relative w-full h-[716px] md:h-[819px] flex items-end pb-margin-desktop mb-section-gap">
+<div class="absolute inset-0 z-0">
+<img alt="A premium, dark gray luxury SUV traversing a rugged, rocky mountain pass at twilight. The vehicle's sleek, modern design contrasts with the harsh, untamed landscape. Volumetric lighting from the headlights cuts through a light mist. The aesthetic is cinematic, high-contrast, and emphasizes all-weather capability and commanding presence, with subtle golden-hour reflections on the metallic paint." class="w-full h-full object-cover object-center filter brightness-50 contrast-125" data-alt="A premium, dark gray luxury SUV traversing a rugged, rocky mountain pass at twilight. The vehicle's sleek, modern design contrasts with the harsh, untamed landscape. Volumetric lighting from the headlights cuts through a light mist. The aesthetic is cinematic, high-contrast, and emphasizes all-weather capability and commanding presence, with subtle golden-hour reflections on the metallic paint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWB3icHgKOdEyMsyRR563ZtRubTVhNcmf6gadlqkMGSOotq3qx6LWex9HSibLznLtHMbI9cfyrpmJUFcv1hrp39VntFiYMeSS6ieJfV4XiAoiupBCp_BiQssEGdvN9pAmKnBGYk495V7Zg082zK0xng_W3R-3Em93h05E7WzHfTmS3u8aPN4dDJAdFG1Allk51bn29LNOa8tlosf42az5RPTasX2GYQm4whi-hbze_IKDnWxwvckhHgg_Xf_Zw-QeZj65dWqa1CwA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="inline-flex items-center space-x-2 bg-surface-container-low border border-outline-variant px-3 py-1 rounded mb-stack-md">
+<span class="material-symbols-outlined text-secondary text-sm">category</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Vehicle Class</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-stack-md text-glow">Sport Utility Vehicle</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    The SUV has evolved from utilitarian roots to become the ultimate expression of versatile luxury. Offering commanding road presence, expansive interior volume, and advanced all-weather capability, the modern SUV effortlessly bridges the gap between rugged off-road performance and premium urban refinement.
+                </p>
+</div>
+</section>
+<!-- Analytics & Specs Bento Grid -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Purpose Card -->
+<div class="col-span-1 md:col-span-8 glass-panel rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">explore</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">The Architecture of Purpose</h2>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-stack-md">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">width</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Practicality</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Unmatched cargo volume and flexible seating configurations for dynamic lifestyles.</p>
+</div>
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">weather_snowy</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Capability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Advanced AWD systems and adaptive suspensions for all-weather confidence.</p>
+</div>
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">visibility</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Presence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Elevated seating positions provide commanding visibility and psychological security.</p>
+</div>
+</div>
+</div>
+<!-- Pros/Cons Card -->
+<div class="col-span-1 md:col-span-4 bg-surface-container border border-surface-bright rounded-xl p-8 flex flex-col justify-between">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-stack-md flex items-center">
+<span class="material-symbols-outlined mr-2 text-secondary">balance</span>
+                            Segment Dynamics
+                        </h2>
+<div class="mb-stack-lg">
+<h4 class="font-label-md text-label-md text-secondary mb-2 uppercase tracking-widest">Advantages</h4>
+<ul class="space-y-2">
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-green-500 mr-2 text-sm">add</span> Exceptional Space &amp; Comfort
+                                </li>
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-green-500 mr-2 text-sm">add</span> Superior Forward Visibility
+                                </li>
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-green-500 mr-2 text-sm">add</span> Enhanced Passive Safety
+                                </li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-outline mb-2 uppercase tracking-widest">Compromises</h4>
+<ul class="space-y-2">
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-red-500 mr-2 text-sm">remove</span> Higher Fuel Consumption
+                                </li>
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-red-500 mr-2 text-sm">remove</span> Urban Maneuverability Constraints
+                                </li>
+<li class="flex items-center text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-red-500 mr-2 text-sm">remove</span> Elevated Center of Gravity
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Segment Leaders Gallery -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-lg border-l-4 border-secondary pl-4">Segment Pinnacles</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Range Rover -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low border border-surface-bright hover:border-secondary transition-colors duration-500">
+<div class="h-64 overflow-hidden relative">
+<img alt="A pristine white luxury SUV parked on a minimalist concrete plinth against a dark, moody studio background. Professional studio lighting highlights the vehicle's smooth, reductive design language and sophisticated proportions. The aesthetic is extremely high-end, clean, and emphasizes aristocratic elegance." class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A pristine white luxury SUV parked on a minimalist concrete plinth against a dark, moody studio background. Professional studio lighting highlights the vehicle's smooth, reductive design language and sophisticated proportions. The aesthetic is extremely high-end, clean, and emphasizes aristocratic elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7Z49-pMZngH6fj4TM2SUsn0E0vC28bxdyuODeNkGQgdgVXUQ1Q4_sUtsVABT4nng4QzEFWTdHhfBvLdPo3dPMghq3ZltAe-uBRNF-yWN7bAfWvbPF9qgB7hsijHfjrLJ5aMl6gLP8UaZbvJ79_VRcO132uIBQLpce023dHNrgCIXDe3L-LE0hSXJDHnfks_mubgBrXn3AM_KF0NzUnW0N1bNpsxhScZ9UElLp9yLwDOJnir48-3Pgj5YxoA18tnRmwGBr29SnQ64"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+</div>
+<div class="p-6 relative -mt-12">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Range Rover</h3>
+<p class="font-label-md text-label-md text-secondary mb-stack-md uppercase tracking-widest">The Aristocrat</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Powertrain</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">4.4L Twin-Turbo V8</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Traction</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Intelligent AWD</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">Capacity</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">83.5 cu ft</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Porsche Cayenne -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low border border-surface-bright hover:border-secondary transition-colors duration-500">
+<div class="h-64 overflow-hidden relative">
+<img alt="A sleek, aerodynamic dark silver performance SUV taking a sharp corner on a winding mountain road. Motion blur on the wheels and background conveys high speed and dynamic handling. The lighting is dramatic, accentuating the vehicle's muscular haunches and aggressive stance. The aesthetic is technical, precise, and performance-oriented." class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A sleek, aerodynamic dark silver performance SUV taking a sharp corner on a winding mountain road. Motion blur on the wheels and background conveys high speed and dynamic handling. The lighting is dramatic, accentuating the vehicle's muscular haunches and aggressive stance. The aesthetic is technical, precise, and performance-oriented." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2SjQ4luANkgdEZSrg06wOb7ajzH_wvdeOGrVyNxLcQgEJWH25KEuBmfvfAcxW1DJ_H10-pV_IRw9YRLHof8rzzwbrErzrqd4utxDllKL41IB_P5HnVLhO4djaucyfui5t5_snJ__WUp6vpL9ltfSUvFF5DMDsnhLPVKC4J26NtB47QaDDg4IytkReFquM4WZo5xiykYGaclHB5M16yXuG9V6v75nvviCduriP_UofPYZlzRjK4cZPLZO1BoJJyQ4lFu_6doSUwpY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+</div>
+<div class="p-6 relative -mt-12">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Porsche Cayenne</h3>
+<p class="font-label-md text-label-md text-secondary mb-stack-md uppercase tracking-widest">The Athlete</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Powertrain</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">4.0L Twin-Turbo V8</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Traction</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">PTM Active AWD</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">Capacity</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">60.3 cu ft</span>
+</div>
+</div>
+</div>
+</div>
+<!-- BMW X5 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low border border-surface-bright hover:border-secondary transition-colors duration-500">
+<div class="h-64 overflow-hidden relative">
+<img alt="A modern, sharp-lined black luxury SUV parked in a sleek, futuristic urban environment at night. Neon reflections from the cityscape glint off the vehicle's polished surfaces and aggressive kidney grille. The setting implies technological sophistication and executive power. The aesthetic is dark, high-contrast, and deeply urban." class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A modern, sharp-lined black luxury SUV parked in a sleek, futuristic urban environment at night. Neon reflections from the cityscape glint off the vehicle's polished surfaces and aggressive kidney grille. The setting implies technological sophistication and executive power. The aesthetic is dark, high-contrast, and deeply urban." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiqhsyiZ4fv2HEIyZHfM8IV02Erx5lx5gm-sMbsw3zTFv1SLo5w5PYWTemVk5ncuwmvhnq9Mpdm6F8Z0jBx7ljp0nLJQXThO6nZKJ-6yWTiFyzNQr0K_Gwfl5-YO4eRVqzIvMTswpqUNM1TxyUn0Yme__IvkUoXvD-W60v7nEDGbusgzsEzgxJVuSHXOVqTUg0NaxYk5wplTqvW0gGU668EDnpP5pElUlhndpSyUylGN3OS_w2xP_oTnBYPrWd6ixZcdzCvInjE-g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+</div>
+<div class="p-6 relative -mt-12">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">BMW X5</h3>
+<p class="font-label-md text-label-md text-secondary mb-stack-md uppercase tracking-widest">The Benchmark</p>
+<div class="space-y-3">
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Powertrain</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">3.0L Inline-6 Turbo</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Traction</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">xDrive AWD</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">Capacity</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">72.3 cu ft</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto border-t border-surface-bright">
+<div class="col-span-1 md:col-span-2">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-stack-sm">
+                    AUTO-PEDIA
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-stack-md">
+                    © 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.
+                </p>
+</div>
+<div class="col-span-1">
+<ul class="space-y-stack-sm">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<ul class="space-y-stack-sm">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

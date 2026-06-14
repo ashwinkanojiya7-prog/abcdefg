@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUTO-PEDIA | Comparison Tool &amp; Registry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Inter:wght@400;500&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#474646",
+                    "tertiary-fixed": "#e4e2e1",
+                    "surface-container-lowest": "#0c0f0f",
+                    "surface-variant": "#333535",
+                    "primary-container": "#0a0a0a",
+                    "inverse-primary": "#5f5e5e",
+                    "on-surface": "#e2e2e2",
+                    "surface-container-high": "#282a2b",
+                    "on-background": "#e2e2e2",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-tint": "#c9c6c5",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-secondary": "#3c2f00",
+                    "secondary-container": "#af8d11",
+                    "outline": "#8e9192",
+                    "secondary": "#e9c349",
+                    "on-tertiary": "#303030",
+                    "inverse-surface": "#e2e2e2",
+                    "surface-dim": "#121414",
+                    "surface": "#121414",
+                    "surface-container": "#1e2020",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary": "#313030",
+                    "on-primary-fixed": "#1c1b1b",
+                    "tertiary-container": "#0a0a0a",
+                    "primary": "#c9c6c5",
+                    "tertiary": "#c8c6c6",
+                    "on-tertiary-container": "#7a7979",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "error": "#ffb4ab",
+                    "surface-container-highest": "#333535",
+                    "surface-container-low": "#1a1c1c",
+                    "surface-bright": "#37393a",
+                    "on-primary-container": "#7b7979",
+                    "on-secondary-container": "#342800",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "background": "#121414",
+                    "secondary-fixed": "#ffe088",
+                    "outline-variant": "#444748",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-fixed": "#e5e2e1",
+                    "on-error-container": "#ffdad6",
+                    "inverse-on-surface": "#2f3131",
+                    "on-error": "#690005",
+                    "error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "stack-sm": "8px",
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Geist"],
+                    "title-lg": ["Outfit"],
+                    "headline-lg": ["Outfit"],
+                    "label-md": ["Geist"],
+                    "display-lg": ["Outfit"],
+                    "headline-md": ["Outfit"],
+                    "headline-lg-mobile": ["Outfit"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0A0A0A;
+            color: #E2E2E2;
+            -webkit-font-smoothing: antialiased;
+        }
+        .carbon-texture {
+            background-image: 
+                linear-gradient(45deg, #111 25%, transparent 25%), 
+                linear-gradient(-45deg, #111 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #111 75%), 
+                linear-gradient(-45deg, transparent 75%, #111 75%);
+            background-size: 4px 4px;
+            background-color: #0A0A0A;
+        }
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-glow {
+            box-shadow: 0 0 20px rgba(233, 195, 73, 0.15);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .vignette-overlay {
+            background: linear-gradient(to top, rgba(10,10,10,1) 0%, rgba(10,10,10,0) 100%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-lg">
+<span class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface">AUTO-PEDIA</span>
+</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Types</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1" href="#">Registry</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="bg-surface-container-lowest border border-outline-variant rounded-lg pl-10 pr-4 py-2 font-label-md text-label-md focus:outline-none focus:border-secondary transition-all w-64" placeholder="Search registry..." type="text"/>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md text-label-md font-bold scale-95 active:scale-90 transition-transform">Sign In</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-section-gap">
+<!-- Hero Comparison Selector -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="relative rounded-xl overflow-hidden carbon-texture p-12 border border-white/5">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background opacity-80"></div>
+<div class="relative z-10 text-center mb-12">
+<h1 class="font-display-lg text-headline-lg text-on-surface mb-stack-sm uppercase tracking-tight">Comparison Matrix</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Select elite engineering specimens for technical cross-analysis.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter relative z-10">
+<!-- Slot 1 -->
+<div class="glass-panel p-6 rounded-xl flex flex-col items-center gap-stack-md group cursor-pointer border-secondary/30">
+<div class="w-full aspect-video bg-surface-container rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A professional studio shot of a Rosso Corsa Ferrari 296 GTB, captured from a low profile angle showcasing its aerodynamic curves. The lighting is high-contrast cinematic, reflecting gold accents on the obsidian floor of a luxury automotive vault. The mood is sophisticated and emphasizes technical excellence and premium design heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaRACq6tpHu6YCSaMiNvJfQLfogWV_4HFzjj4Bv4a30Wkfi08h0d65hhuCdthvPOeNf8zOfmyjQb39n-u91X_-GAkUZ_dvO_F2A2b677MlA-oPhSNxzLd02HFZTPwyNitBD1xsU-dYcfFyj-lXC-cfqs0wYsxS3euBmyq2hJUw02WrDLR9mXABz7GLQLwZxzDc6NRVnfdGmADXjvcXyTpyO7Kd-k0Ovs3f3stPSPegdQbkGN1tJcuXFuJY4l5IazDg2KFfl-doPQA"/>
+</div>
+<div class="text-center">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Selected Specimen</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Ferrari 296 GTB</h3>
+</div>
+<button class="text-on-surface-variant hover:text-secondary flex items-center gap-1 font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">refresh</span> Change Selection
+                        </button>
+</div>
+<!-- Versus Icon -->
+<div class="absolute left-1/3 top-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center z-20">
+<div class="w-12 h-12 rounded-full glass-panel border-secondary/50 flex items-center justify-center">
+<span class="font-title-lg text-title-lg text-secondary italic">VS</span>
+</div>
+</div>
+<!-- Slot 2 -->
+<div class="glass-panel p-6 rounded-xl flex flex-col items-center gap-stack-md group cursor-pointer border-white/10">
+<div class="w-full aspect-video bg-surface-container rounded-lg overflow-hidden flex items-center justify-center border-2 border-dashed border-outline-variant">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-secondary transition-colors">add_circle</span>
+</div>
+<div class="text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Empty Slot</span>
+<h3 class="font-title-lg text-title-lg text-on-surface-variant">Add Vehicle</h3>
+</div>
+<button class="bg-surface-container-high text-on-surface px-6 py-2 rounded-lg font-label-md text-label-md">Open Selector</button>
+</div>
+<!-- Comparison Summary -->
+<div class="bg-secondary-container/10 p-8 rounded-xl border border-secondary/20 flex flex-col justify-center gap-stack-md">
+<h4 class="font-title-lg text-title-lg text-secondary">Analysis Overview</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Our technical data highlights a 12% performance variance in power-to-weight ratios between these classes.</p>
+<div class="space-y-stack-sm mt-4">
+<div class="flex justify-between text-label-sm font-label-sm border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase">Engine Master</span>
+<span class="text-on-surface">Ferrari</span>
+</div>
+<div class="flex justify-between text-label-sm font-label-sm border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase">Value Factor</span>
+<span class="text-on-surface">TBD</span>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary w-full py-4 rounded-lg font-label-md text-label-md font-bold mt-4 gold-glow">GENERATE FULL REPORT</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Matrix -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/10">
+<th class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Metric</th>
+<th class="py-6 px-4 font-title-lg text-title-lg text-secondary">Ferrari 296 GTB</th>
+<th class="py-6 px-4 font-title-lg text-title-lg text-on-surface-variant">BMW M4 Competition</th>
+<th class="py-6 px-4 font-title-lg text-title-lg text-on-surface-variant">Mahindra XUV700</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors group">
+<td class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase">Engine</td>
+<td class="py-6 px-4 text-on-surface font-semibold">2.9L V6 Hybrid</td>
+<td class="py-6 px-4 text-on-surface-variant">3.0L Straight-6 Twin-Turbo</td>
+<td class="py-6 px-4 text-on-surface-variant">2.0L Turbo Petrol / 2.2L Diesel</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase">Horsepower</td>
+<td class="py-6 px-4 text-secondary font-bold">819 HP</td>
+<td class="py-6 px-4 text-on-surface-variant">503 HP</td>
+<td class="py-6 px-4 text-on-surface-variant">197 HP</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase">0-60 mph</td>
+<td class="py-6 px-4 text-secondary font-bold">2.9s</td>
+<td class="py-6 px-4 text-on-surface-variant">3.4s</td>
+<td class="py-6 px-4 text-on-surface-variant">9.2s</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase">Top Speed</td>
+<td class="py-6 px-4 text-on-surface">205 mph</td>
+<td class="py-6 px-4 text-on-surface">180 mph</td>
+<td class="py-6 px-4 text-on-surface-variant">118 mph</td>
+</tr>
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+<td class="py-6 px-4 font-label-md text-label-md text-on-surface-variant uppercase">Base Price</td>
+<td class="py-6 px-4 text-on-surface">$342,205</td>
+<td class="py-6 px-4 text-on-surface">$79,595</td>
+<td class="py-6 px-4 text-secondary font-bold">₹14.01 Lakh</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Registry Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-display-lg text-headline-md text-on-surface uppercase tracking-tight">The Global Registry</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">An exhaustive collection of automotive engineering marvels.</p>
+</div>
+<div class="flex gap-stack-md">
+<button class="px-4 py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md border border-white/10 hover:border-secondary transition-all">Supercars</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md border border-white/10 hover:border-secondary transition-all">SUVs</button>
+<button class="px-4 py-2 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md border border-white/10 hover:border-secondary transition-all">Wagons</button>
+<button class="px-4 py-2 rounded-lg border border-secondary text-secondary font-label-md text-label-md gold-glow">Indian Origin</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Registry Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/3] rounded-xl overflow-hidden mb-4 border border-white/10">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A dark metallic BMW M4 Competition Coupe parked in a modern minimalist industrial garage. High-contrast side lighting creates sharp reflections along the body lines, emphasizing the aggressive posture. The palette is dominated by deep obsidian and cool slate tones, with a premium cinematic atmosphere typical of high-end car photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEYBMvOcPSuHRRj87JMLH592SNrM1Dj0Qde6zguTh9FiAsGWsybq4-NEOYKEckUFNB_mT_1PQDi-cPZb43SIDH-iPd6QwPfetsIq6RucKJwbNnCDeuWooy8a_Xt-0ZeDqhNAwnzrXYp7IQM6IvPdvvlanasbGKw2C39hcEcM2VjTWpsSCRWJ5rjZdwmfEykOSQaqAutO3ULqeUSuHXZ9YCeqxWtvHTJBJiwy_l8hcLbz2-xPveLuDkMgCIdhAolCak4xMaUQD94zc"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-black/60 backdrop-blur-md rounded border border-white/20 font-label-sm text-label-sm text-on-surface uppercase">M Performance</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">BMW M4 Competition</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">Bavarian Precision</p>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+</div>
+<!-- Registry Card 2 (Indian) -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/3] rounded-xl overflow-hidden mb-4 border border-white/10">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A rugged yet modern Mahindra XUV700 in a midnight blue finish, photographed at twilight on a sleek urban highway. The city lights blur in the background, creating a soft bokeh effect while the car's LED signature lamps are sharp and glowing. The composition is clean and premium, highlighting the vehicle's sophisticated SUV silhouette against a deep night-sky palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4-Q6klrRg5Ug9BWIRsjUWIh8ImVPq480GKU0fwSSgzRRY-EQobYB7Fk1v29bQt1NaHctOcKUXTYor4p2MekX9ivsoKaZdlXi5Dnv6OS7Aly_IjEzJboHCrLUiXpX_6UarHiLKilPBSOT5RywKYWB2Z0n_qCGaY9HrjUarltoXTU1Lg3qBSPiNOnAT5E27b-uG8TPCnEwLY2BJbCBnbUdlQ_zqXessoS_dH6uZiOSbTbM0iBtPIIMGm_vREOJ9BG0H4mufssD1wWA"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-secondary/80 backdrop-blur-md rounded border border-secondary text-on-secondary font-label-sm text-label-sm uppercase">Indian Category</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">Mahindra XUV700</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">The Tech-Forward SUV</p>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+</div>
+<!-- Registry Card 3 (SUV) -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/3] rounded-xl overflow-hidden mb-4 border border-white/10">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A satin black Lamborghini Urus positioned on a luxury showroom floor with polished obsidian tiling. The lighting is focused and dramatic, highlighting the sharp, angular geometry of the SUV. The overall mood is powerful and exclusive, with subtle gold ambient lighting reflecting off the metallic surfaces in a high-key luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDteBdYJGH8lnue0Ac_WAU_A-LCsEITCJldPWbWhGhBRr3U0F3khhdUKG6MDtMsmleHtRjVI9xLknkDl2ii5NZh5ITyqcq9-8w4rUK35QKx_lCkNgywWQ4lokBNINRBEt78KNYBrn-O2RTjdt-fb6sdcgcOxow3HsSMng2_mVoLRhpZCoKKtQp5NDqWKgtfW_GBgKCktcHcUbs17AbYONsdhBUX_zNqMJrXAzUfrb7jz9JM71lqFNkyp2yawyz7VxQHCCRyE4ZGRXM"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">Lamborghini Urus</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">Super SUV Mastery</p>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+</div>
+<!-- Registry Card 4 (Wagon) -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/3] rounded-xl overflow-hidden mb-4 border border-white/10">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sleek Audi RS6 Avant in Nardo Grey, parked in a minimalist architectural space featuring clean concrete lines and large glass panels. The cool, neutral lighting highlights the car's aggressive wide-body stance and high-performance design. The mood is modern and technically precise, reflecting the ultimate performance wagon heritage with an elite visual tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIsAA3mov1NVe5wsQEAe6Zin4qIEy_DPMC5Kbh8kUEluaL_j9d0rzfiHTJUUktptv0RuXx0K7m-uMJUV0eiSAxNfw-zk1dUdJwejsnY-aWNNyR97qwzsV92SFuwr90Uad5JDDAHkRNZy9Dglgezti_GIxheGbOMI7Dopb-qqxzFGKPCBkOz7ywlpowEUxiuwCCtaJnpYUh15YavFVbF4n3PIoeDAhqFyfaZVFAe019sc1n631rq84bbxs7hazdEbxR4Ex4ZYRxyrA"/>
+<div class="absolute top-4 left-4">
+<span class="px-2 py-1 bg-black/60 backdrop-blur-md rounded border border-white/20 font-label-sm text-label-sm text-on-surface uppercase">Avant</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">Audi RS6 Avant</h4>
+<p class="font-label-md text-label-md text-on-surface-variant">The Ultimate Wagon</p>
+</div>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</div>
+</div>
+</div>
+<div class="mt-section-gap flex justify-center">
+<button class="bg-surface-container border border-white/10 px-12 py-4 rounded-lg font-label-md text-label-md text-on-surface hover:border-secondary transition-colors uppercase tracking-widest group">
+                    View Complete Encyclopedia <span class="material-symbols-outlined align-middle ml-2 group-hover:translate-x-1 transition-transform">trending_flat</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest border-t border-white/10">
+<div class="bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px] py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="font-title-lg text-title-lg font-bold text-on-surface block mb-stack-md">AUTO-PEDIA</span>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80">The definitive digital encyclopedia for automotive precision and performance engineering.</p>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-stack-lg">Encyclopedia</h5>
+<ul class="space-y-stack-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Archive</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Editorial Standards</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Heritage Brands</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-stack-lg">Corporate</h5>
+<ul class="space-y-stack-sm">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Brand Partnerships</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="flex flex-col items-start md:items-end">
+<h5 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-stack-lg">Identity</h5>
+<div class="flex gap-stack-md mb-stack-lg">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary transition-colors">language</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary transition-colors">public</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary transition-colors">token</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-right">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for table rows highlight
+        document.querySelectorAll('tbody tr').forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                row.querySelectorAll('td').forEach(td => {
+                    if(td.classList.contains('text-on-surface-variant')) {
+                        td.classList.replace('text-on-surface-variant', 'text-on-surface');
+                    }
+                });
+            });
+            row.addEventListener('mouseleave', () => {
+                row.querySelectorAll('td').forEach(td => {
+                    if(!td.classList.contains('font-bold') && !td.classList.contains('font-semibold')) {
+                        td.classList.add('text-on-surface-variant');
+                    }
+                });
+            });
+        });
+
+        // Sticky Nav logic
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const nav = document.querySelector('nav');
+            if (currentScroll > 100) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-0');
+            } else {
+                nav.classList.remove('py-2');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>

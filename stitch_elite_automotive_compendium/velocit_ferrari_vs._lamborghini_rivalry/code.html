@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUTO-PEDIA: Elegance vs. Extravagance | Ferrari vs. Lamborghini</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#c9c6c5",
+                      "tertiary-fixed": "#e4e2e1",
+                      "inverse-on-surface": "#2f3131",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface-container": "#1e2020",
+                      "surface-container-lowest": "#0c0f0f",
+                      "surface-container-high": "#282a2b",
+                      "error-container": "#93000a",
+                      "surface-container-low": "#1a1c1c",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-secondary": "#3c2f00",
+                      "primary-fixed": "#e5e2e1",
+                      "on-secondary-container": "#342800",
+                      "surface-dim": "#121414",
+                      "outline": "#8e9192",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "background": "#121414",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-primary": "#313030",
+                      "surface-container-highest": "#333535",
+                      "on-background": "#e2e2e2",
+                      "on-primary-container": "#7b7979",
+                      "error": "#ffb4ab",
+                      "surface-bright": "#37393a",
+                      "surface": "#121414",
+                      "tertiary": "#c8c6c6",
+                      "surface-variant": "#333535",
+                      "on-tertiary-container": "#7a7979",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-error": "#690005",
+                      "surface-tint": "#c9c6c5",
+                      "secondary": "#e9c349",
+                      "secondary-container": "#af8d11",
+                      "inverse-primary": "#5f5e5e",
+                      "on-tertiary": "#303030",
+                      "on-primary-fixed": "#1c1b1b",
+                      "primary": "#c9c6c5",
+                      "tertiary-container": "#0a0a0a",
+                      "primary-container": "#0a0a0a",
+                      "outline-variant": "#444748",
+                      "secondary-fixed": "#ffe088",
+                      "inverse-surface": "#e2e2e2",
+                      "on-surface-variant": "#c4c7c7",
+                      "on-surface": "#e2e2e2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-sm": "8px",
+                      "gutter": "24px",
+                      "container-max": "1440px",
+                      "section-gap": "80px",
+                      "unit": "8px",
+                      "stack-lg": "32px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "stack-md": "16px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Geist"],
+                      "headline-md": ["Outfit"],
+                      "title-lg": ["Outfit"],
+                      "display-lg": ["Outfit"],
+                      "headline-lg": ["Outfit"],
+                      "headline-lg-mobile": ["Outfit"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Geist"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .golden-glow:hover {
+            box-shadow: 0 0 20px rgba(233, 195, 73, 0.15);
+        }
+        .vignette-bottom {
+            background: linear-gradient(to top, theme('colors.surface-container-lowest') 0%, transparent 100%);
+        }
+        .bg-pattern {
+            background-image: radial-gradient(theme('colors.surface-variant') 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopNavBar Shared Component -->
+<header class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface">
+                AUTO-PEDIA
+            </div>
+<nav class="hidden md:flex gap-8 items-center font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Types</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Registry</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center justify-center text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md text-label-md scale-95 active:scale-90 transition-transform hover:brightness-110">
+                    Sign In
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-20">
+<!-- Hero Section: Split Rivalry -->
+<section class="relative w-full h-[819px] min-h-[600px] flex flex-col md:flex-row bg-surface-container-lowest overflow-hidden">
+<!-- Ferrari Side -->
+<div class="w-full md:w-1/2 h-1/2 md:h-full relative group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A striking automotive photograph of a modern red Ferrari sports car parked on an empty race track at dawn. The scene is captured with cinematic precision, emphasizing the elegant, aerodynamic curves of the vehicle against a high-contrast backdrop of deep slate shadows and warm morning light. The mood is sophisticated and focused, highlighting racing pedigree and premium Italian engineering. The color palette relies heavily on obsidian black, pure white, and vibrant 'Rosso Corsa' red." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxT37YB7nP7zI9TkKzW1U-MVSrdl-mu0NnW7LnnKKhDK6XYSLb_jgcxH6fcZ4OGlxzmlSOtXwQoP6sc-Mkvjd7jiWY0ooEgzQ1Cm_jgEuD-RBvC8yHLtPjuq0XGst46Fd4_IIl8hd2gT98Sapw20AanRMlQ14R4maoI5l9D06fOeDZEJ7ptdxJsiPTk_3nW7776-Kdaib-0k7tc3YY1LphnPDZnHj4Q9zLm7ev2iYw5RaafaV20F1k85wxZ04lr50XUeIsG55tFI0');">
+</div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-margin-mobile md:p-margin-desktop vignette-bottom">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-2">Elegance &amp; Heritage</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4">FERRARI</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md hidden md:block">
+                        The purest expression of racing pedigree. Where naturally aspirated V12 symphonies meet timeless Italian elegance.
+                    </p>
+</div>
+</div>
+<!-- VS Divider -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 glass-panel rounded-full w-16 h-16 flex items-center justify-center golden-glow transition-all">
+<span class="font-title-lg text-title-lg text-secondary italic">VS</span>
+</div>
+<!-- Lamborghini Side -->
+<div class="w-full md:w-1/2 h-1/2 md:h-full relative group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="An aggressive, high-contrast automotive photograph of a sleek matte black Lamborghini hypercar angled sharply in an industrial, brutalist setting. The dramatic lighting casts deep shadows and highlights the car's avant-garde, angular geometry and carbon fiber textures. The aesthetic is extremely modern and intense, focusing on brutal performance and visual extravagance. The dominant palette is obsidian black, slate gray, and subtle metallic gold reflections." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAN7G_0t8n5sxpSHBxQqrbzUuT69aTMuaVSc-hT2mJfrElvPRSUFAMYZpAY9zKO9Q7CuviQ-GGjlIr3lqaqQgduVn2GfF7ZxJE0tOxjdr6vSf77aWk19Lo62pDvtrp4s8x3l1I5SqLvsGCTktaiu8J-WzAd0l5lQCumzP-HfZZqQHXDN9mS5N7WXTIdjG7YtHj8IfztZvRGz3J2jIUkPvZYppKFxm0JvyX9TpImtoonPTCqVCRL56JDUAAKhvDtbIFL3-N0vJuJOYs');">
+</div>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500"></div>
+<div class="absolute inset-0 flex flex-col justify-end items-end text-right p-margin-mobile md:p-margin-desktop vignette-bottom">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-2">Extravagance &amp; Brutality</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4">LAMBORGHINI</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md hidden md:block">
+                        Avant-garde design forged in absolute performance. A celebration of active aero, carbon monocoques, and unapologetic power.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Engineering DNA Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Engineering DNA</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Contrasting philosophies achieving the pinnacle of automotive engineering.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Ferrari DNA Card -->
+<div class="glass-panel rounded-xl p-stack-lg border border-surface-container-high relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-secondary" data-icon="settings">settings</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-title-lg text-title-lg text-on-surface border-b border-surface-variant pb-4 mb-4">The Prancing Horse</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="music_note">music_note</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Naturally Aspirated V12s</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Linear power delivery and an unmatched acoustic profile prioritizing emotional connection.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="air">air</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Fluid Aerodynamics</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Sculpted by wind tunnels to maintain elegant silhouettes while generating immense downforce organically.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Lamborghini DNA Card -->
+<div class="glass-panel rounded-xl p-stack-lg border border-surface-container-high relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-secondary" data-icon="architecture">architecture</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-title-lg text-title-lg text-on-surface border-b border-surface-variant pb-4 mb-4">The Raging Bull</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="hexagon">hexagon</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Carbon Monocoque Focus</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Ultra-rigid, lightweight chassis design derived directly from aerospace engineering principles.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="flash_on">flash_on</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Active Aero (ALA)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Aggressive, brutalist deployment of mechanized surfaces to vector aerodynamic load instantly.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px] mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto text-on-surface-variant">
+<div class="md:col-span-1">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-stack-sm opacity-80 hover:opacity-100 transition-opacity">
+                    AUTO-PEDIA
+                </div>
+<p class="font-label-sm text-label-sm mt-stack-md text-on-surface-variant">
+                    © 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.
+                </p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-8 gap-y-4 md:justify-end items-start font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUTO-PEDIA | Supercars</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#5f5e5e",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface": "#121414",
+                      "surface-bright": "#37393a",
+                      "error-container": "#93000a",
+                      "inverse-surface": "#e2e2e2",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-container": "#7b7979",
+                      "primary-fixed": "#e5e2e1",
+                      "outline-variant": "#444748",
+                      "on-surface-variant": "#c4c7c7",
+                      "tertiary-container": "#0a0a0a",
+                      "surface-container-low": "#1a1c1c",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-container-high": "#282a2b",
+                      "on-tertiary": "#303030",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-secondary-container": "#342800",
+                      "surface-container": "#1e2020",
+                      "outline": "#8e9192",
+                      "tertiary": "#c8c6c6",
+                      "background": "#121414",
+                      "secondary-container": "#af8d11",
+                      "on-secondary": "#3c2f00",
+                      "surface-container-highest": "#333535",
+                      "on-background": "#e2e2e2",
+                      "on-tertiary-container": "#7a7979",
+                      "error": "#ffb4ab",
+                      "surface-tint": "#c9c6c5",
+                      "tertiary-fixed": "#e4e2e1",
+                      "surface-variant": "#333535",
+                      "primary": "#c9c6c5",
+                      "primary-container": "#0a0a0a",
+                      "on-surface": "#e2e2e2",
+                      "on-error": "#690005",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-primary": "#313030",
+                      "surface-container-lowest": "#0c0f0f",
+                      "secondary": "#e9c349",
+                      "surface-dim": "#121414",
+                      "secondary-fixed": "#ffe088",
+                      "inverse-on-surface": "#2f3131",
+                      "tertiary-fixed-dim": "#c8c6c6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-md": "16px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "stack-lg": "32px",
+                      "section-gap": "80px",
+                      "container-max": "1440px",
+                      "stack-sm": "8px",
+                      "unit": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "headline-lg-mobile": ["Outfit"],
+                      "title-lg": ["Outfit"],
+                      "headline-md": ["Outfit"],
+                      "display-lg": ["Outfit"],
+                      "label-md": ["Geist"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Outfit"],
+                      "label-sm": ["Geist"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; color: #e2e2e2; }
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-left: 1px solid rgba(255,255,255,0.05);
+        }
+        .gold-glow {
+            box-shadow: 0 4px 20px rgba(233, 195, 73, 0.15);
+        }
+        .vignette {
+            background: radial-gradient(circle, transparent 50%, #0A0A0A 150%);
+        }
+        .gradient-fade {
+            background: linear-gradient(to top, #0A0A0A 0%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md bg-background text-on-background selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-sm shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface" href="#">AUTO-PEDIA</a>
+<div class="hidden md:flex gap-8 items-center font-label-md text-label-md">
+<a class="text-secondary border-b-2 border-secondary pb-1 scale-95 active:scale-90 transition-transform" href="#">Types</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Brands</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Registry</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors">search</span>
+<button class="hidden md:block bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded hover:brightness-110 transition-all font-medium">Sign In</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-grow pt-24 pb-section-gap">
+<!-- Hero Section -->
+<section class="relative h-[614px] min-h-[500px] w-full max-w-container-max mx-auto mb-section-gap">
+<div class="absolute inset-0 w-full h-full">
+<img alt="Supercar Hero" class="w-full h-full object-cover" data-alt="A cinematic, low-angle shot of a sleek, aggressive supercar bathed in dramatic, moody lighting. The car is positioned on a slick, dark surface reflecting scattered neon lights. The background is a blurred, high-tech urban environment at night. The color palette emphasizes deep obsidian blacks, slate grays, and striking, vibrant accents of metallic gold and neon red to highlight the vehicle's aerodynamic curves and premium engineering context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5c-l8h5VKtAmmQkz_JeAFqaaIKrHO9EMCgm7qNEEpJHUqt7dc8Tz8EjMHia-z_HhTS2hM1glo0uhEn7OitrmA2fjl0V2BiHy272a2fIBiS-c8xqCZYs8kWJ0dHCwav9nOHb-ysUhhvhsmntbO-gblQAtzFZeWF_JWAUtiKn27jkOGRveKdOicCo-dQPbNNh3RY8Ki0y5tZJIgw-L3FvO34G7Iw2RgkXe_OOErbVqrrqj1fbJneSgW2_PgblzSQhcfMtEPq7ULONo"/>
+<div class="absolute inset-0 vignette"></div>
+<div class="absolute inset-0 gradient-fade"></div>
+</div>
+<div class="relative h-full flex flex-col justify-end px-margin-mobile md:px-margin-desktop pb-12">
+<span class="font-label-md text-label-md text-secondary tracking-[0.2em] uppercase mb-4">Vehicle Typology</span>
+<h1 class="font-display-lg text-display-lg md:text-[96px] md:leading-[100px] text-on-surface mb-6">Supercar</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    The absolute pinnacle of driver-focused engineering. Supercars are uncompromising machines designed to deliver explosive speed, razor-sharp track capability, and dramatic, exotic styling. They exist at the intersection of aerospace technology and automotive passion, prioritizing raw performance and emotional engagement above all else.
+                </p>
+</div>
+</section>
+<!-- Specs & Pros/Cons Bento -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Purpose Card -->
+<div class="md:col-span-4 glass-panel rounded-xl p-8 flex flex-col">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">speed</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">Core Purpose</h3>
+</div>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary text-sm mt-1">check_circle</span> Unrestricted high-speed performance</li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary text-sm mt-1">check_circle</span> Exotic, aerodynamic-driven styling</li>
+<li class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary text-sm mt-1">check_circle</span> Track-capable dynamics and handling</li>
+</ul>
+</div>
+<!-- Pros/Cons -->
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-low border border-surface-bright rounded-xl p-8">
+<h4 class="font-label-md text-label-md text-tertiary tracking-widest uppercase mb-4">The Advantages</h4>
+<ul class="space-y-4">
+<li class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface mb-1">Visual Impact</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Striking designs that command attention and define automotive eras.</span>
+</li>
+<li class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface mb-1">Thrilling Dynamics</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Unparalleled acceleration, cornering grip, and braking performance.</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container-low border border-surface-bright rounded-xl p-8">
+<h4 class="font-label-md text-label-md text-tertiary tracking-widest uppercase mb-4">The Compromises</h4>
+<ul class="space-y-4">
+<li class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface mb-1">High Maintenance</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Requires specialized, expensive care and frequent servicing intervals.</span>
+</li>
+<li class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface mb-1">Low Visibility</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Compromised sightlines due to aerodynamic profiles and mid-engine layouts.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Best in Segment -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-lg">Best in Segment</h2>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Car 1 -->
+<div class="group relative bg-[#1A1A1A] border border-[#2D2D2D] rounded-xl overflow-hidden hover:border-secondary transition-colors duration-300 cursor-pointer">
+<div class="h-48 overflow-hidden relative">
+<img alt="Ferrari" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A vivid, profile shot of a stunning bright red Ferrari supercar parked in a minimalist, concrete brutalist environment. The high-contrast lighting accentuates the sharp aerodynamic lines and glossy paint against the deep slate gray background. Subtle lens flares and a metallic sheen give the image a highly polished, premium editorial feel fitting a high-end encyclopedia." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7vZfkWu8Re3qA1VtMPiU7pHLQ_osIPo9p3Q06VwV1SZ0rid5RL-Gw-j33zfLLRn-IiN1P-AS_KfykLphXJbfshHO2F2DmWc1I7bV-TPjcANqngtmKeJE4hfGzKtsB1I2v9qA8RRgEy3jjNkvgQ-UNhWDCddciJ1A-PXgdlpNXAV1zr_CiwvkGJJ-KPshdWfAZfpvRuYQ0Qy996shEYTxx2k8gyG6trg6f6jCJN801qiXqvMDMRNXr6Ef-UoHW9gIRFnPab-NWtkI"/>
+<div class="absolute inset-0 gradient-fade opacity-80"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">V6 Hybrid</span>
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">RWD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-4">Ferrari 296 GTB</h3>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Power</span>
+<span class="font-label-md text-label-md text-secondary">819 hp</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">0-60 mph</span>
+<span class="font-label-md text-label-md text-secondary">2.9 s</span>
+</div>
+<div class="flex justify-between pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Top Speed</span>
+<span class="font-label-md text-label-md text-secondary">205 mph</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Car 2 -->
+<div class="group relative bg-[#1A1A1A] border border-[#2D2D2D] rounded-xl overflow-hidden hover:border-secondary transition-colors duration-300 cursor-pointer">
+<div class="h-48 overflow-hidden relative">
+<img alt="Lamborghini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An aggressive front-quarter view of a matte black Lamborghini supercar under dramatic, cinematic studio lighting. The sharp, angular, stealth-fighter-like design is highlighted by thin strips of white light, emphasizing the wide stance and low profile. The environment is entirely obsidian black, allowing the intricate details of the front fascia to emerge from the darkness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9HYoZ2B7A-l_eg1iOC87x1g6WbwLWsFANrjt03llLKMjMuA1c4cfvqMqhLH2r30rVMr_NT3Tycm4tBlVVmE3GzvzATkwPEfPp2o6mjIkaPuByUFND15Wzuy3QedzWMRDooqE9mdYlTuNdHZLbyRJjzO2MUvRSJnjT-o4tDliBoVgS2DSaM1CQxDqsHQzFC_HsezpxSFqXiCKD-z5W-FHLEdt1Z5CIB93W_iVgmu-CmuasxwJB1T_IvMD3uDqS2d6ZEOi64ExtVV8"/>
+<div class="absolute inset-0 gradient-fade opacity-80"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">V10</span>
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">AWD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-4">Lamborghini Huracán</h3>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Power</span>
+<span class="font-label-md text-label-md text-secondary">631 hp</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">0-60 mph</span>
+<span class="font-label-md text-label-md text-secondary">2.8 s</span>
+</div>
+<div class="flex justify-between pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Top Speed</span>
+<span class="font-label-md text-label-md text-secondary">202 mph</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Car 3 -->
+<div class="group relative bg-[#1A1A1A] border border-[#2D2D2D] rounded-xl overflow-hidden hover:border-secondary transition-colors duration-300 cursor-pointer">
+<div class="h-48 overflow-hidden relative">
+<img alt="McLaren" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A dynamic, panning shot of a sleek silver McLaren supercar speeding down an empty, winding canyon road at dusk. The motion blur creates a sense of immense speed, while the car remains tack-sharp. The sky is a gradient of deep twilight blues and purples, contrasting with the metallic silver bodywork and the glowing red tail lights of the vehicle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC76bjfiY4Vy_Qgz8zty6S8t4iuSQjdIoeBnnBh7JWoKK-rijuJmihnD8rQ2R_uEQ7_sEh6zbWrnaQWyVl055tSYTBs-lyGPzU1zCcinhFAugltuP5zhCFU88Tg9stC1vWPtuHV38vji6FI7fZHXrJ-z8ZUqjvtzw9EX1S--cg3OO4fnCqAPVBK03jQS4fK0e1gQnuFKzHRrucB17G5GO70sfgr1-bq4a9DdGduk_dBMyK_-RgVB2bbq8PF00jV6nTj4WfC1KC7yn0"/>
+<div class="absolute inset-0 gradient-fade opacity-80"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">V8 Twin-Turbo</span>
+<span class="bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm px-2 py-1 rounded">RWD</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-4">McLaren 750S</h3>
+<div class="space-y-2">
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Power</span>
+<span class="font-label-md text-label-md text-secondary">740 hp</span>
+</div>
+<div class="flex justify-between border-b border-[#2D2D2D] pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">0-60 mph</span>
+<span class="font-label-md text-label-md text-secondary">2.7 s</span>
+</div>
+<div class="flex justify-between pb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Top Speed</span>
+<span class="font-label-md text-label-md text-secondary">206 mph</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<span class="font-title-lg text-title-lg font-bold text-on-surface block mb-4">AUTO-PEDIA</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-8 md:justify-end items-center font-body-md text-body-md">
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim underline transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim underline transition-all" href="#">Editorial Standards</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim underline transition-all" href="#">Brand Partnerships</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim underline transition-all" href="#">Contact</a>
+<a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-secondary-fixed-dim underline transition-all" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

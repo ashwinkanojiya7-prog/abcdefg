@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Convertibles | AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#8e9192",
+                      "outline-variant": "#444748",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "inverse-surface": "#e2e2e2",
+                      "on-secondary-fixed-variant": "#574500",
+                      "surface-container-low": "#1a1c1c",
+                      "inverse-on-surface": "#2f3131",
+                      "secondary-fixed-dim": "#e9c349",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-container": "#7b7979",
+                      "secondary-container": "#af8d11",
+                      "on-primary-fixed-variant": "#474646",
+                      "surface-container": "#1e2020",
+                      "tertiary-container": "#0a0a0a",
+                      "on-primary": "#313030",
+                      "surface-dim": "#121414",
+                      "on-tertiary-container": "#7a7979",
+                      "on-error": "#690005",
+                      "surface": "#121414",
+                      "surface-tint": "#c9c6c5",
+                      "surface-container-lowest": "#0c0f0f",
+                      "inverse-primary": "#5f5e5e",
+                      "background": "#121414",
+                      "error": "#ffb4ab",
+                      "tertiary": "#c8c6c6",
+                      "on-secondary": "#3c2f00",
+                      "surface-variant": "#333535",
+                      "secondary": "#e9c349",
+                      "primary-container": "#0a0a0a",
+                      "on-secondary-fixed": "#241a00",
+                      "on-background": "#e2e2e2",
+                      "error-container": "#93000a",
+                      "surface-container-high": "#282a2b",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "primary-fixed": "#e5e2e1",
+                      "primary": "#c9c6c5",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "on-surface": "#e2e2e2",
+                      "surface-container-highest": "#333535",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "tertiary-fixed": "#e4e2e1",
+                      "surface-bright": "#37393a",
+                      "on-secondary-container": "#342800",
+                      "on-tertiary": "#303030",
+                      "on-surface-variant": "#c4c7c7",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "section-gap": "80px",
+                      "stack-lg": "32px",
+                      "stack-md": "16px",
+                      "unit": "8px",
+                      "stack-sm": "8px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "container-max": "1440px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Geist"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Outfit"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "label-sm": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&amp;family=Inter:wght@400&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Base Dark Theme Overrides & Animations */
+        body {
+            background-color: #0A0A0A; /* Obsidian Black Foundation */
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gold-glow:hover {
+            box-shadow: 0 0 30px rgba(233, 195, 73, 0.15);
+            border-color: rgba(233, 195, 73, 0.3);
+        }
+
+        .vignette-overlay {
+            background: radial-gradient(circle, transparent 50%, #0A0A0A 100%);
+        }
+
+        .gradient-fade-up {
+            background: linear-gradient(to top, #0A0A0A 0%, transparent 100%);
+        }
+
+        /* Brushed Metal Texture Subtle */
+        .brushed-metal {
+            background-image: 
+                repeating-linear-gradient(
+                    135deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(255,255,255,0.01) 2px,
+                    rgba(255,255,255,0.01) 4px
+                ),
+                linear-gradient(to bottom, #1A1A1A, #121212);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)] transition-all duration-300" id="global-nav">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface flex items-center gap-2 hover:opacity-80 transition-opacity" href="#">
+<span class="text-secondary">AUTO</span>-PEDIA
+            </a>
+<!-- Nav Links (Desktop) -->
+<nav class="hidden md:flex gap-8 items-center font-label-md text-label-md">
+<a class="text-secondary border-b-2 border-secondary pb-1 transition-colors duration-300" href="#">Types</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Registry</a>
+</nav>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<button class="hidden md:inline-flex items-center justify-center h-10 px-6 font-label-md text-label-md bg-secondary text-on-secondary rounded-lg scale-95 active:scale-90 transition-transform hover:brightness-110 font-semibold shadow-[0_0_15px_rgba(233,195,73,0.2)]">
+                    Sign In
+                </button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] min-h-[600px] w-full flex items-end pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto group">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="Convertible driving down a scenic coastal highway" class="w-full h-full object-cover object-center transform scale-105 group-hover:scale-100 transition-transform duration-[2s] ease-out" data-alt="A low-angle, high-contrast professional automotive photograph of a sleek, dark metallic luxury convertible driving down a sweeping coastal highway at twilight. The car is the primary focus, sharply in focus against a slightly blurred background conveying speed. The lighting is cinematic, highlighting the reflective curves of the vehicle with a golden-hour glow that perfectly matches the Velocità Gold UI theme. The overall mood is exhilarating, premium, and evocative of freedom, utilizing deep blacks and subtle gold highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4hTi5boVOfd50eZ7SK7ZUFRpTWKKZvdVfxwAWXQe_dt0TLhToVVgBrQc1IAsCKgb_cc9ZLdJ6CZyGOCYtK3n5KRpRALm9PLR2TsIuWiHWqjAe5Wg2pNp-04icAwOiNw7rBqg9f3Zvmc4s8sUdpDxjFq2rE8KTId5YWvfOHraIE8ABsUCrcgLLP6V_evlpSeW9wQc69CabjhWYnkYQDxdMoH69pSc4Sn43NeDIPvSZrwWG4HISXLz40BLdPHIgM-cTduUrs5xr0hQ"/>
+<!-- Overlays for depth and readability -->
+<div class="absolute inset-0 bg-black/40"></div>
+<div class="absolute inset-0 gradient-fade-up z-10"></div>
+<div class="absolute inset-0 vignette-overlay z-10 opacity-70"></div>
+</div>
+<!-- Hero Content -->
+<div class="relative z-20 w-full max-w-4xl grid gap-stack-lg">
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-widest">
+<span class="w-8 h-px bg-secondary"></span>
+                    Body Style / Open-Top
+                </div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface drop-shadow-lg">
+                    Convertibles
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    The visceral experience of open-top motoring captures the pure essence of driving freedom. It is the wind in the cabin, the unfiltered roar of the exhaust, and an unbroken connection to the environment. Convertibles transform an ordinary journey into a sensory-rich event, prioritizing lifestyle and the romance of the open road above utilitarian concerns.
+                </p>
+<div class="flex gap-4 pt-4">
+<div class="glass-panel px-6 py-3 rounded-DEFAULT flex items-center gap-3 border-l-2 border-l-secondary">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Primary Purpose</span>
+<span class="font-label-md text-label-md text-on-surface">Leisure &amp; Lifestyle</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Analysis Section: Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Section Header -->
+<div class="col-span-1 md:col-span-12 mb-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface border-b border-surface-variant pb-4 inline-block">Architectural Analysis</h2>
+</div>
+<!-- Pros Card (Large) -->
+<div class="col-span-1 md:col-span-8 glass-panel rounded-xl p-stack-lg flex flex-col justify-between gold-glow transition-all duration-500 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity transform group-hover:scale-110 duration-700">
+<span class="material-symbols-outlined text-[120px]">thumb_up</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-secondary mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined">add_circle</span> Advantages
+                    </h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-auto">
+<div class="border-l border-surface-variant pl-4">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Infinite Headroom</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Unrestricted vertical space when the roof is stowed.</p>
+</div>
+<div class="border-l border-surface-variant pl-4">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Sensory Experience</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Direct engagement with environmental sights and sounds.</p>
+</div>
+<div class="border-l border-surface-variant pl-4">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">High Style Factor</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Aesthetic prestige and distinct visual presence.</p>
+</div>
+</div>
+</div>
+<!-- Cons Card (Small) -->
+<div class="col-span-1 md:col-span-4 brushed-metal border border-surface-variant rounded-xl p-stack-lg flex flex-col">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-outline">remove_circle</span> Compromises
+                    </h3>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant mt-auto">
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline mt-2 shrink-0"></span>
+<span>Structural rigidity compromises due to lack of fixed roof structure.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline mt-2 shrink-0"></span>
+<span>Severely limited trunk space to accommodate the folding mechanism.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline mt-2 shrink-0"></span>
+<span>Increased cabin noise even when the roof is deployed.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Segment Leaders: Spec Cards -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface-container-low rounded-xl mx-4 md:mx-auto border border-surface-variant">
+<div class="px-margin-mobile md:px-margin-desktop pt-stack-lg mb-stack-lg">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Segment Leaders</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Pinnacle Examples</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 border-t border-surface-variant">
+<!-- Car 1 -->
+<div class="p-8 md:p-12 border-b md:border-b-0 md:border-r border-surface-variant hover:bg-surface-variant/30 transition-colors group cursor-pointer">
+<div class="aspect-[16/9] mb-6 overflow-hidden rounded-lg relative">
+<img alt="Porsche 911 Cabriolet" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A highly detailed studio shot of a modern, silver Porsche 911 Cabriolet with its roof down, positioned against a seamless deep black background. Dramatic, high-contrast edge lighting highlights the iconic curves of the rear fenders and the precision of the alloy wheels. Subtle metallic gold reflections suggest a premium, high-end environment. The image is hyper-realistic, emphasizing technical perfection and luxury in alignment with a dark mode automotive encyclopedia." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5f8FQXylFeiq99HoyWRx32WuC3H_nTEJ_G2F_AU7lT3yeGR2qsQJZQGAucmkwdbCNgioirPBdzVQPpPaQF9rmP8g9Wb-8zRUnCYlUzMQnXWZDpAwUUfKmyiFPODZMplaTA6uHTbC-srH6tmbNbkVFzDNAD4hSIQT7yb_7GIrT6DSxfMcm6ASdWhXcw_sBB3BHaTzrd8O14uXthA4xa87CQnr5nSo2ypAHJK3yPsDWyUkHijkcq8qngBOv2LcgH3XzGRYCeCTta7M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 bg-tertiary-container border border-surface-variant px-3 py-1 rounded text-xs font-label-md text-secondary">
+                            The Precision Tool
+                        </div>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2 group-hover:text-secondary transition-colors">Porsche 911 Cabriolet</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Engineering mastery that defies the typical structural compromises of an open-top chassis, delivering sports car dynamics.</p>
+</div>
+<!-- Car 2 -->
+<div class="p-8 md:p-12 border-b md:border-b-0 md:border-r border-surface-variant hover:bg-surface-variant/30 transition-colors group cursor-pointer">
+<div class="aspect-[16/9] mb-6 overflow-hidden rounded-lg relative">
+<img alt="Bentley Continental GTC" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A luxurious, dark blue Bentley Continental GTC convertible driving slowly past an ultra-modern architectural building at night. The lighting is moody and cinematic, with cool architectural lights reflecting off the car's pristine paintwork. The warm, glowing amber interior is visible, contrasting beautifully with the dark exterior. The overall aesthetic is opulent, heavy, and majestic, fitting perfectly within a high-contrast dark theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2ptdJmGfzomOgOV0IoxiOzD-jKxpZXUdVfa9ejaazVtNs2RBq2R_KDPktpAJFVVr3BrPdDHsXmXflXJ5usH52qYXiD5sIRzJyHLJ4l4SpvFeXWlKAu7gvxpw90-y7kigqWJ1ygNfkZghN5K99lD3pn11PBqaqXXqsTcEpQ1naznJz-hQl93VPn8mtxnkZDEc7rJSo6ZMestt5n8OzpYYN6bcz_rlsXlWSfkmUXfd5KDQseRRvsAhATzVZ21J4mmngmJXIpri6bEA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 bg-tertiary-container border border-surface-variant px-3 py-1 rounded text-xs font-label-md text-secondary">
+                            The Grand Tourer
+                        </div>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2 group-hover:text-secondary transition-colors">Bentley Continental GTC</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">The absolute zenith of open-air luxury, prioritizing continent-crossing comfort, supreme isolation, and handcrafted opulence.</p>
+</div>
+<!-- Car 3 -->
+<div class="p-8 md:p-12 hover:bg-surface-variant/30 transition-colors group cursor-pointer">
+<div class="aspect-[16/9] mb-6 overflow-hidden rounded-lg relative">
+<img alt="Mazda MX-5 RF" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="A dynamic, low-slung tracking shot of a deep metallic red Mazda MX-5 RF navigating a tight mountain pass corner at dawn. The folding hardtop is down. The image conveys agility, lightness, and motion blur on the road surface to emphasize speed. The scene is illuminated by early morning light, creating deep shadows and bright metallic highlights that complement the dark UI design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7rRwHe2DqKHTPOl8YdCIa5zxdDDq-1Cp5-VKPRydzHvReb_6nCwRV-AYcIQtWrI30wZbpJCGeUQnPr0FquuDMdewTa7FACBUMi306NEfwsPJGVF3g8ajC33iP7S3_drxigRr4a0KnuDhC0Z4NZeR1phg9KBvnAzHM7uFpCZtP927Lhf0CUMj4_m7jxqfEH1WYqGkVBufH9hBVPevUXVL_MGKFU2E_CNtdEXdTMdEewdl9JdZrGbmmuFc790zRO21Eoup6urqTREs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 bg-tertiary-container border border-surface-variant px-3 py-1 rounded text-xs font-label-md text-secondary">
+                            The Purest Experience
+                        </div>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2 group-hover:text-secondary transition-colors">Mazda MX-5 RF</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">An accessible masterclass in lightweight engineering and intuitive handling, proving that power is secondary to balance.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full relative mt-section-gap bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<!-- Brand & Copyright -->
+<div class="col-span-1 md:col-span-2 flex flex-col justify-between">
+<div>
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-4">
+<span class="text-secondary">AUTO</span>-PEDIA
+                    </div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                        Engineered for Precision. The definitive authority on automotive architecture and heritage.
+                    </p>
+</div>
+<div class="mt-8 font-label-sm text-label-sm text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity">
+                    © 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.
+                </div>
+</div>
+<!-- Links Column 1 -->
+<div class="col-span-1 flex flex-col gap-4">
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-widest mb-2">Legal &amp; Standards</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Editorial Standards</a>
+</div>
+<!-- Links Column 2 -->
+<div class="col-span-1 flex flex-col gap-4">
+<span class="font-label-md text-label-md text-on-surface uppercase tracking-widest mb-2">Organization</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Brand Partnerships</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all" href="#">Archive</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple script to handle nav bar background blur on scroll for better readability
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('global-nav');
+            if (window.scrollY > 50) {
+                nav.style.backgroundColor = 'rgba(26, 26, 26, 0.9)';
+                nav.style.backdropFilter = 'blur(24px)';
+            } else {
+                nav.style.backgroundColor = 'rgba(45, 45, 45, 0.7)';
+                nav.style.backdropFilter = 'blur(12px)';
+            }
+        });
+    </script>
+</body></html>

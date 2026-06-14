@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hatchback | AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Inter:wght@400;500&amp;family=Geist:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#5f5e5e",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface": "#121414",
+                      "surface-bright": "#37393a",
+                      "error-container": "#93000a",
+                      "inverse-surface": "#e2e2e2",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-container": "#7b7979",
+                      "primary-fixed": "#e5e2e1",
+                      "outline-variant": "#444748",
+                      "on-surface-variant": "#c4c7c7",
+                      "tertiary-container": "#0a0a0a",
+                      "surface-container-low": "#1a1c1c",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-container-high": "#282a2b",
+                      "on-tertiary": "#303030",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-secondary-container": "#342800",
+                      "surface-container": "#1e2020",
+                      "outline": "#8e9192",
+                      "tertiary": "#c8c6c6",
+                      "background": "#121414",
+                      "secondary-container": "#af8d11",
+                      "on-secondary": "#3c2f00",
+                      "surface-container-highest": "#333535",
+                      "on-background": "#e2e2e2",
+                      "on-tertiary-container": "#7a7979",
+                      "error": "#ffb4ab",
+                      "surface-tint": "#c9c6c5",
+                      "tertiary-fixed": "#e4e2e1",
+                      "surface-variant": "#333535",
+                      "primary": "#c9c6c5",
+                      "primary-container": "#0a0a0a",
+                      "on-surface": "#e2e2e2",
+                      "on-error": "#690005",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-primary": "#313030",
+                      "surface-container-lowest": "#0c0f0f",
+                      "secondary": "#e9c349",
+                      "surface-dim": "#121414",
+                      "secondary-fixed": "#ffe088",
+                      "inverse-on-surface": "#2f3131",
+                      "tertiary-fixed-dim": "#c8c6c6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-md": "16px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "stack-lg": "32px",
+                      "section-gap": "80px",
+                      "container-max": "1440px",
+                      "stack-sm": "8px",
+                      "unit": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Outfit"
+                      ],
+                      "title-lg": [
+                              "Outfit"
+                      ],
+                      "headline-md": [
+                              "Outfit"
+                      ],
+                      "display-lg": [
+                              "Outfit"
+                      ],
+                      "label-md": [
+                              "Geist"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Outfit"
+                      ],
+                      "label-sm": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background: rgba(45, 45, 45, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .carbon-pattern {
+            background-color: #121414;
+            background-image: radial-gradient(#2D2D2D 1px, transparent 1px);
+            background-size: 8px 8px;
+        }
+        .gold-glow {
+            box-shadow: 0 0 20px rgba(233, 195, 73, 0.15);
+        }
+        .gold-glow-hover:hover {
+            box-shadow: 0 0 30px rgba(233, 195, 73, 0.25);
+        }
+        .vignette {
+            background: linear-gradient(to top, #0A0A0A 0%, transparent 100%);
+        }
+      </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[rgba(45,45,45,0.7)] backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface hover:text-secondary transition-colors duration-300 scale-95 active:scale-90" href="#">AUTO-PEDIA</a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">Types</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Brands</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Registry</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="text-on-surface hover:text-secondary transition-colors duration-300 scale-95 active:scale-90">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-4 py-2 rounded font-medium hover:brightness-110 transition-all duration-300 scale-95 active:scale-90">Sign In</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto space-y-section-gap">
+<!-- Hero Section -->
+<section class="relative h-[716px] min-h-[500px] w-full rounded-xl overflow-hidden glass-panel group">
+<img alt="A dynamic, high-contrast shot of a sleek, modern hot hatch carving through a neon-lit urban environment at night. The car is finished in a metallic slate gray, reflecting the city lights. The lighting is dramatic, emphasizing the aggressive stance and aerodynamic lines of the vehicle. The overall aesthetic is premium, energetic, and heavily influenced by high-end automotive photography, utilizing deep blacks and pure whites." class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A dynamic, high-contrast shot of a sleek, modern hot hatch carving through a neon-lit urban environment at night. The car is finished in a metallic slate gray, reflecting the city lights. The lighting is dramatic, emphasizing the aggressive stance and aerodynamic lines of the vehicle. The overall aesthetic is premium, energetic, and heavily influenced by high-end automotive photography, utilizing deep blacks and pure whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHO9-YSAZjlV9yIRMwzM7235FAQgdeDToRKkAB89-7Dh6n4ttU2vPOoSzNt17o9VyXFtJ88bCRYGq2JQXr9PSPBseCPdY_-bP05qcHVVSva7nn-XK3nWuXTZe6gLu7oc7LEfOml8GuwKfheS1-2l1jvGelTQzkUkQKjhRqBtj6hL4dJLnTkkpjANICWoMYfdNt_QuDjVEzloFeXe8oKo0GPdbA2aGTMSLRXWhoo8ziWDI0viF9u69CVU-pxZ8LgMZD48cMQ4b6PZk"/>
+<div class="absolute inset-0 vignette"></div>
+<div class="absolute bottom-0 left-0 p-stack-lg w-full md:w-2/3 lg:w-1/2">
+<div class="flex gap-stack-sm mb-stack-sm">
+<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-1 rounded border border-outline-variant">URBAN</span>
+<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-2 py-1 rounded border border-outline-variant">EFFICIENCY</span>
+<span class="bg-secondary/20 text-secondary font-label-sm text-label-sm px-2 py-1 rounded border border-secondary/50">HOT HATCH</span>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-stack-md text-on-surface tracking-tighter">The Hatchback</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-prose">
+                    The perfect equilibrium of compact maneuverability and surprising utility. Designed for the urban environment, hatchbacks offer an unparalleled blend of efficiency and modular space. In their most potent 'hot hatch' iterations, they deliver exhilarating performance capabilities disguised in a practical silhouette.
+                </p>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-3 rounded-lg font-medium hover:brightness-110 transition-all duration-300 gold-glow gold-glow-hover inline-flex items-center gap-2">
+                    Explore Inventory
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Dynamic Grid Layout -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Pros & Cons Bento -->
+<div class="md:col-span-5 flex flex-col gap-gutter">
+<div class="glass-panel p-stack-lg rounded-xl h-full border border-surface-bright/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">balance</span>
+</div>
+<h2 class="font-title-lg text-title-lg mb-stack-md text-on-surface">Dynamics &amp; Utility</h2>
+<div class="space-y-stack-md mt-stack-lg">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<h3 class="font-label-md text-label-md text-on-surface">Advantages</h3>
+</div>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-2 pl-6">
+<li class="relative before:absolute before:left:-4 before:top-2 before:w-1.5 before:h-1.5 before:bg-secondary before:rounded-full">Exceptional Urban Maneuverability</li>
+<li class="relative before:absolute before:left:-4 before:top-2 before:w-1.5 before:h-1.5 before:bg-secondary before:rounded-full">Effortless Parking in Tight Spaces</li>
+<li class="relative before:absolute before:left:-4 before:top-2 before:w-1.5 before:h-1.5 before:bg-secondary before:rounded-full">Highly Modular Cargo Capacity</li>
+</ul>
+</div>
+<div class="pt-stack-md border-t border-outline-variant/30">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-error text-sm" style="font-variation-settings: 'FILL' 1;">cancel</span>
+<h3 class="font-label-md text-label-md text-on-surface">Compromises</h3>
+</div>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-2 pl-6">
+<li class="relative before:absolute before:left:-4 before:top-2 before:w-1.5 before:h-1.5 before:bg-error/70 before:rounded-full">Limited Rear Passenger Legroom</li>
+<li class="relative before:absolute before:left:-4 before:top-2 before:w-1.5 before:h-1.5 before:bg-error/70 before:rounded-full">Increased Highway Road Noise Intrusion</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Best in Segment Spotlight -->
+<div class="md:col-span-7 rounded-xl overflow-hidden glass-panel border border-surface-bright/20 flex flex-col">
+<div class="p-stack-md border-b border-outline-variant/30 bg-surface/50 backdrop-blur-md flex justify-between items-center">
+<h2 class="font-title-lg text-title-lg text-on-surface">Segment Benchmark</h2>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest">TOP TIER</span>
+</div>
+<div class="flex-1 relative group">
+<img alt="A striking side-profile shot of a high-performance hot hatch, specifically resembling a modern Golf R or Civic Type R. The car is painted in a deep metallic blue, contrasting sharply against a stark, minimalist concrete background. The lighting is cinematic, highlighting the aggressive alloy wheels, red brake calipers, and sharp aerodynamic bodylines. The image is crisp, conveying speed and precision." class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A striking side-profile shot of a high-performance hot hatch, specifically resembling a modern Golf R or Civic Type R. The car is painted in a deep metallic blue, contrasting sharply against a stark, minimalist concrete background. The lighting is cinematic, highlighting the aggressive alloy wheels, red brake calipers, and sharp aerodynamic bodylines. The image is crisp, conveying speed and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QpoHGw--zWmChqS4WbSFIfdLdD9TEl6E5-O1IXclLyn1o6ih1_kgDvxxexY7yMC5dpYaV6P5UET2b1c8P4sPqNoNJwfL-Hxhk2ClmwSGm7nL9Ncjk3jXDC2NLqRRMAWMmkMqqm0Qz7X4GlUWL1vDs4hFS8xrApraXzpnK1oLhpddIk_SpCnD2WQ_AhaGP6rw-xZ0jET8XAMuXRGxHYmWm1zN0BEb1BfG03d9MjRrBXMPowpEONES-ErWu0CnLnHX06li8GLgzYk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-stack-lg">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Volkswagen Golf R</h3>
+<div class="grid grid-cols-3 gap-4 mt-stack-md">
+<div class="bg-surface-container/80 backdrop-blur-sm p-3 rounded border border-outline-variant/50">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">POWER</span>
+<span class="block font-title-lg text-title-lg text-secondary">315 HP</span>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-sm p-3 rounded border border-outline-variant/50">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">0-60 MPH</span>
+<span class="block font-title-lg text-title-lg text-secondary">3.9s</span>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-sm p-3 rounded border border-outline-variant/50">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">DRIVE</span>
+<span class="block font-title-lg text-title-lg text-secondary">AWD</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Alternatives List -->
+<section class="carbon-pattern rounded-xl p-stack-lg border border-surface-bright/20">
+<h2 class="font-title-lg text-title-lg text-on-surface mb-stack-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">flag</span>
+                Notable Contenders
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Civic Type R Card -->
+<div class="glass-panel p-stack-md rounded-lg flex items-center gap-stack-md hover:border-secondary/50 transition-colors cursor-pointer group">
+<div class="w-24 h-24 rounded bg-surface overflow-hidden flex-shrink-0">
+<img alt="A close-up, low-angle shot of a white Honda Civic Type R, focusing on its aggressive front fascia and iconic red Honda badge. The lighting is studio-quality, creating harsh contrasts and deep shadows that emphasize the sharp, angular design language. The background is a pure, solid black to isolate the vehicle." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up, low-angle shot of a white Honda Civic Type R, focusing on its aggressive front fascia and iconic red Honda badge. The lighting is studio-quality, creating harsh contrasts and deep shadows that emphasize the sharp, angular design language. The background is a pure, solid black to isolate the vehicle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsp53xEGXZZvfrCpyroJVnawZcpCAw9KHjCiK8Py-X4_wxR2qW96JL0nl8CtKc7sGgj3eYPmg7-_fXDkf8ulmxZaUIf7mqPxL1e4Oq_g8LJuMusvLhETcDEHolSBZdDNuzOa42uZGcW89M5P_-ero-QUn7kb-agcIlv1P1UpvgJYBBDSaCPZHdQ5QYuSkO96kKwladgPBrYRRk-UDlzEtBJS1HvOSDOikYTlVZ3qetR6-t0bIoGPGRAsx9y8M0aocX50Qzu-3euQo"/>
+</div>
+<div class="flex-1">
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">Honda Civic Type R</h4>
+<div class="flex gap-2 mt-2 flex-wrap">
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded border border-outline-variant">315 HP</span>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded border border-outline-variant">FWD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+<!-- AMG A45 Card -->
+<div class="glass-panel p-stack-md rounded-lg flex items-center gap-stack-md hover:border-secondary/50 transition-colors cursor-pointer group">
+<div class="w-24 h-24 rounded bg-surface overflow-hidden flex-shrink-0">
+<img alt="A dramatic, rear-quarter view of a Mercedes-AMG A45 hatchback in a matte metallic grey finish. The shot focuses on the quad exhaust tips, aggressive rear diffuser, and the iconic AMG badging. The setting is a dimly lit, industrial parking garage with stark overhead fluorescent lighting reflecting off the car's bodywork. The mood is powerful and exclusive." class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A dramatic, rear-quarter view of a Mercedes-AMG A45 hatchback in a matte metallic grey finish. The shot focuses on the quad exhaust tips, aggressive rear diffuser, and the iconic AMG badging. The setting is a dimly lit, industrial parking garage with stark overhead fluorescent lighting reflecting off the car's bodywork. The mood is powerful and exclusive." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxDz9v3CigZ9FhKuYJTzMsXXN1LemmXvH-ABVDvu3szOnl4Trxpxuf4mUFjhsvbfWW-6yTuP4_KJaj8Goh9ycs16Z_e0kQDhahKrT7l9SD4nDrhZuWR0H0gs6b8k63q29nlW8m8KKP6Pmh9RI_Uu6ehX7vBIYxmvnrWUNqiB-qPWdz4Xm5nuXrCZdomXKc_5vBtkxHFp3JsnsJb-ek03t-kgqw_AQxSvmHmst3dHuVCN1ecSeLNdIUhThHT1Y-B2ooYVHrXNwRAQg"/>
+</div>
+<div class="flex-1">
+<h4 class="font-title-lg text-title-lg text-on-surface group-hover:text-secondary transition-colors">Mercedes-AMG A45</h4>
+<div class="flex gap-2 mt-2 flex-wrap">
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded border border-outline-variant">416 HP</span>
+<span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded border border-outline-variant">AWD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-secondary transition-colors">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto opacity-80 hover:opacity-100 transition-opacity duration-300">
+<div class="md:col-span-1">
+<h2 class="font-title-lg text-title-lg font-bold text-on-surface mb-stack-md tracking-tighter">AUTO-PEDIA</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-stack-lg max-w-[200px]">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-md md:justify-end items-start">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim hover:underline transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim hover:underline transition-all duration-300" href="#">Editorial Standards</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim hover:underline transition-all duration-300" href="#">Brand Partnerships</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim hover:underline transition-all duration-300" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed-dim hover:underline transition-all duration-300" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>

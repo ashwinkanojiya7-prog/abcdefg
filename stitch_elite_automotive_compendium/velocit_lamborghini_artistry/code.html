@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lamborghini - AUTO-PEDIA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Outfit:wght@500;600;700&amp;family=Geist:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#5f5e5e",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface": "#121414",
+                        "surface-bright": "#37393a",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e2e2e2",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#7b7979",
+                        "primary-fixed": "#e5e2e1",
+                        "outline-variant": "#444748",
+                        "on-surface-variant": "#c4c7c7",
+                        "tertiary-container": "#0a0a0a",
+                        "surface-container-low": "#1a1c1c",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-high": "#282a2b",
+                        "on-tertiary": "#303030",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-secondary-container": "#342800",
+                        "surface-container": "#1e2020",
+                        "outline": "#8e9192",
+                        "tertiary": "#c8c6c6",
+                        "background": "#121414",
+                        "secondary-container": "#af8d11",
+                        "on-secondary": "#3c2f00",
+                        "surface-container-highest": "#333535",
+                        "on-background": "#e2e2e2",
+                        "on-tertiary-container": "#7a7979",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#c9c6c5",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-variant": "#333535",
+                        "primary": "#c9c6c5",
+                        "primary-container": "#0a0a0a",
+                        "on-surface": "#e2e2e2",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-primary": "#313030",
+                        "surface-container-lowest": "#0c0f0f",
+                        "secondary": "#e9c349",
+                        "surface-dim": "#121414",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-on-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#c8c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "section-gap": "80px",
+                        "container-max": "1440px",
+                        "stack-sm": "8px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "title-lg": ["Outfit"],
+                        "headline-md": ["Outfit"],
+                        "display-lg": ["Outfit"],
+                        "label-md": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Outfit"],
+                        "label-sm": ["Geist"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0A0A0A;
+            color: #e2e2e2;
+        }
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid #2D2D2D;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-glow:hover {
+            box-shadow: 0 0 20px rgba(233, 195, 73, 0.15);
+            border-color: #e9c349;
+        }
+        .carbon-texture {
+            background-image: 
+                linear-gradient(45deg, #0c0f0f 25%, transparent 25%, transparent 75%, #0c0f0f 75%, #0c0f0f), 
+                linear-gradient(45deg, #0c0f0f 25%, transparent 25%, transparent 75%, #0c0f0f 75%, #0c0f0f);
+            background-size: 4px 4px;
+            background-position: 0 0, 2px 2px;
+        }
+        .vignette-bottom {
+            background: linear-gradient(to top, #0A0A0A 0%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<nav class="bg-[rgba(45,45,45,0.7)] backdrop-blur-xl text-secondary fixed top-0 w-full z-50 border-b border-white/10 shadow-[0_0_20px_rgba(233,195,73,0.15)]">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-title-lg font-bold tracking-tighter text-on-surface">
+                AUTO-PEDIA
+            </div>
+<div class="hidden md:flex items-center space-x-gutter">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Types</a>
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Brands</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">Registry</a>
+</div>
+<div class="flex items-center space-x-stack-md">
+<button class="hidden md:flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant text-on-surface hover:text-secondary hover:border-secondary transition-all">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded font-label-md text-label-md hover:brightness-110 transition-all scale-95 active:scale-90 transition-transform">Sign In</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] min-h-[600px] w-full flex items-end pb-section-gap overflow-hidden">
+<div class="absolute inset-0 w-full h-full bg-surface-container-lowest">
+<img alt="A highly detailed cinematic shot of a sleek, aggressive Lamborghini Aventador parked in a stark, obsidian black studio. The car is illuminated by dramatic overhead lighting, emphasizing its sharp, wedge-shaped silhouette and carbon fiber details. Deep shadows and metallic reflections create a luxurious, technical elegance typical of high-end automotive photography." class="w-full h-full object-cover opacity-60" data-alt="A highly detailed cinematic shot of a sleek, aggressive Lamborghini Aventador parked in a stark, obsidian black studio. The car is illuminated by dramatic overhead lighting, emphasizing its sharp, wedge-shaped silhouette and carbon fiber details. Deep shadows and metallic reflections create a luxurious, technical elegance typical of high-end automotive photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByMiuxSw-mzjntrWEmiEKnwnLU-48WnjF60ssDLlWJO6-o7tikP1XV5MiREQ9-InBa7zfOvo_2WqsqXFl753bBBwee7B0HEQ4CFejdgboMEf78l2WQTuL09Ej72GtLqhy0w4UNGYQUBYIBezQnj1E93CwN0Xz1FEhlcNHX14IPy4mreUVHj7pInl7QjOo-UIHnXksI8Tc-sqas_-VdxgeL_HVgq6vMzV4UqF4DkkZgL1hTVvNkMpR1PApzPOX-nVjifn-WHmLx1t8"/>
+<div class="absolute inset-0 vignette-bottom"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-stack-lg">
+<div class="max-w-2xl">
+<span class="inline-block px-3 py-1 bg-[#2D2D2D] text-secondary font-label-sm text-label-sm rounded mb-stack-md border border-white/10 uppercase tracking-widest">Italian Engineering</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-stack-sm">LAMBORGHINI</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Founded in 1963 by Ferruccio Lamborghini to challenge Ferrari. Renowned for its unapologetically bold, wedge-shaped designs and naturally aspirated V12 engines.</p>
+</div>
+<div class="glass-panel p-stack-md rounded-lg flex gap-gutter items-center">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Headquarters</p>
+<p class="font-title-lg text-title-lg text-on-surface">Sant'Agata Bolognese</p>
+</div>
+<div class="h-10 w-px bg-white/10"></div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Founded</p>
+<p class="font-title-lg text-title-lg text-on-surface">1963</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Milestones & Identity Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-stack-lg flex items-center gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Heritage &amp; Engineering</h2>
+<div class="h-px bg-white/10 flex-grow"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[250px]">
+<!-- DNA Card -->
+<div class="md:col-span-8 md:row-span-2 glass-panel rounded-xl p-stack-lg flex flex-col justify-between gold-glow transition-all duration-300 relative overflow-hidden group">
+<div class="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity">
+<img alt="Close-up macro photography of a Lamborghini V12 engine block. The lighting is moody and high-contrast, highlighting the metallic textures, red accents, and intricate mechanical details. The image conveys precision engineering and raw power within a dark, premium aesthetic." class="w-full h-full object-cover" data-alt="Close-up macro photography of a Lamborghini V12 engine block. The lighting is moody and high-contrast, highlighting the metallic textures, red accents, and intricate mechanical details. The image conveys precision engineering and raw power within a dark, premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvTLMQxtL-wW912R0q-MKFHzqVqVPGdmQU3Bwin_AVR0oSAIxeogxVvMaYOutHUN5hNo-cgMnzILjEZxb1ttVHWDVgm2C-XdMyySVByx66vMh8DOowU_oyoRWhn58B2o-Agq2oN-LrFh7c5iZCWeNrZCygVt9G-iuESaVZdB7vwQIKawgQYmlb4OfQtMAscfpqsU4tjnIB31CMRHu-NB6dvIzaI0Y0SmzMROQI_3BtBsKY2VVO6z_UpKylzM45Kt0hZp8taY2lq6U"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A] via-[#0A0A0A]/80 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-[32px] mb-stack-md">speed</span>
+<h3 class="font-headline-md text-title-lg md:text-headline-md text-on-surface mb-stack-sm">The Raging Bull DNA</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Lamborghini's engineering philosophy is built on uncompromised performance. The signature naturally aspirated V12s deliver unmatched visceral power, paired with aggressive aerodynamic packages and the iconic scissor doors that define the brand's theatrical presence.</p>
+</div>
+<div class="relative z-10 flex gap-stack-sm mt-stack-lg flex-wrap">
+<span class="px-3 py-1 bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm rounded border border-white/10">N/A V12 Engines</span>
+<span class="px-3 py-1 bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm rounded border border-white/10">Active Aero</span>
+<span class="px-3 py-1 bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm rounded border border-white/10">Scissor Doors</span>
+<span class="px-3 py-1 bg-[#2D2D2D] text-on-surface font-label-sm text-label-sm rounded border border-white/10">Carbon Monocoque</span>
+</div>
+</div>
+<!-- Miura Milestone -->
+<div class="md:col-span-4 md:row-span-1 glass-panel rounded-xl p-stack-md flex flex-col justify-end relative overflow-hidden gold-glow transition-all duration-300">
+<div class="absolute inset-0 opacity-40">
+<img alt="A vintage Lamborghini Miura presented in a dimly lit, minimalist museum setting. Spotlights hit the sweeping curves of the classic supercar, emphasizing its revolutionary mid-engine layout. The deep shadows and warm highlights create a sense of automotive history and prestige." class="w-full h-full object-cover" data-alt="A vintage Lamborghini Miura presented in a dimly lit, minimalist museum setting. Spotlights hit the sweeping curves of the classic supercar, emphasizing its revolutionary mid-engine layout. The deep shadows and warm highlights create a sense of automotive history and prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwpvfvX1GVgLFV3m3sKyIRfeWX_ipCflGUZgl08WBb5pKY1N3iV0ISc7vwZqZc3ZZkRkqCL8Dp5A7pMUqOpK_GYJ_bhyYnQQQl2PVcqhvv7Qr7893ZS7f3jRUmovyDulOp_ss6qnF4OrH3xLqrccnbjDZY4eI50j3Nqrt5tZDftxFQF_yb2fcR8RujwKcwnYTCkEYo4lCUYA2XjvVG4M7ZFBeNM3QqJbuVSp5VqsnHqsxxewjMGNTAGOIxesvFPcvl9sVRDykYc_A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] to-transparent"></div>
+</div>
+<div class="relative z-10">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">1966</p>
+<h4 class="font-title-lg text-title-lg text-on-surface">The First Supercar</h4>
+<p class="font-body-md text-sm text-on-surface-variant line-clamp-2">Launch of the Miura, establishing the mid-engine layout as the standard.</p>
+</div>
+</div>
+<!-- Countach Milestone -->
+<div class="md:col-span-4 md:row-span-1 glass-panel rounded-xl p-stack-md flex flex-col justify-end relative overflow-hidden gold-glow transition-all duration-300">
+<div class="absolute inset-0 carbon-texture opacity-50"></div>
+<div class="relative z-10">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">1974</p>
+<h4 class="font-title-lg text-title-lg text-on-surface">Cultural Impact</h4>
+<p class="font-body-md text-sm text-on-surface-variant">The Countach introduces the wedge shape, defining poster-car culture for decades.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Models Showcase -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface-container-low border-y border-white/5">
+<div class="mb-stack-lg text-center">
+<h2 class="font-headline-md text-headline-md text-on-surface">Iconic Lineage</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-sm">The bloodline of Sant'Agata Bolognese.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Model 1 -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden glass-panel">
+<img alt="A striking white Lamborghini Countach parked on a dark, wet asphalt road at night. Streetlights reflect off the sharp, angular bodywork and the iconic rear wing. The mood is cinematic, retro-futuristic, and highly contrasted, showcasing the pure aggressive design language." class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-100" data-alt="A striking white Lamborghini Countach parked on a dark, wet asphalt road at night. Streetlights reflect off the sharp, angular bodywork and the iconic rear wing. The mood is cinematic, retro-futuristic, and highly contrasted, showcasing the pure aggressive design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFefyetxK-kHzYXbnFzke-Tgai35AAObqaOJQSCTohxGwsHFgu0_234ZRXQJCZ385WjKPCNiblI638kUjiPxjbXxuedYXx5RhcYCvbCCZPYNd9zlblJT5Edv9dX_34Ji5e1wZWPpGIRoHgVUAabSsCvAVSvUm93OOdUqq10OIcnA_G502HQqR4NT5TDNXp4arcuDlo_lgYnCf-7xSKPoMmjWdGMkdcUPhojrPQtOriXOIglZLtvSNGsGIdTysgOvJJsajBrl0MBbI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Countach</h3>
+<div class="flex justify-between items-center text-secondary font-label-md text-label-md">
+<span>V12</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Model 2 -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden glass-panel">
+<img alt="A matte grey Lamborghini Huracan speeding through a modern, neon-lit tunnel. The motion blur conveys extreme speed, while the sharp focus on the car highlights its aggressive front fascia and low stance. The lighting is high-tech, dark, and energetic." class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-100" data-alt="A matte grey Lamborghini Huracan speeding through a modern, neon-lit tunnel. The motion blur conveys extreme speed, while the sharp focus on the car highlights its aggressive front fascia and low stance. The lighting is high-tech, dark, and energetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbElfBabWtGs61Yovj05WSeu7Fog1UCkTfLnxg7-HkgpFIkhtmUVszqSnfvw8rW0ssLM9EuiesoLGwbPitwfzrIRUINjnPXVIl-77mA7XtyuzjA4TEPi4RxYVhSTMAtLuI-NkqvkZnZ-NB3eX3HU5TFVSBvbHY7viuIeIJv8oJvIwVxKopww7YG0nhq_erzBLMC0bAuDxU-DhMZaeCQZsG_D5DEB6uDKRFzTl1z3JialZBVBhtNMP0XeIL19ztHmmld8fox6MR__g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Huracán</h3>
+<div class="flex justify-between items-center text-secondary font-label-md text-label-md">
+<span>V10</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Model 3 -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden glass-panel">
+<img alt="A dark green Lamborghini Sian hybrid hypercar shot in a stark, futuristic studio environment. The golden accents on the wheels and bodywork catch the light perfectly against the deep shadows. The image feels extremely premium, technical, and cutting-edge." class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-70 group-hover:opacity-100" data-alt="A dark green Lamborghini Sian hybrid hypercar shot in a stark, futuristic studio environment. The golden accents on the wheels and bodywork catch the light perfectly against the deep shadows. The image feels extremely premium, technical, and cutting-edge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBugTmRCalwC_YyiekGGwqI9W8hlwKtRd5YuLyFk46olOxRN2M-IxGGfwhHCGvJ9haTU2oSQqA5a799HhvGwAOT3i0NhUJ838xUpDsNOIkk5EjMnXO2lr0yFuQMfaqTD7Oin_wem8jh4lFO8PBNE5J2EX6Af_bbysGq2qLyj-rhw2Hj3VwfOZRD2799U5jpRvmSAtki1Ac4JLzWpU47H9wnslUJ-fCc5ZOFRVDFl9fFkfqX5MagnAVzurG1cgmNNDv1xsa5tVSan-c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-stack-md">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1">Sián</h3>
+<div class="flex justify-between items-center text-secondary font-label-md text-label-md">
+<span>Hybrid V12</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full relative border-t border-white/5">
+<div class="bg-[linear-gradient(45deg,#0c0f0f_25%,#121414_25%,#121414_50%,#0c0f0f_50%,#0c0f0f_75%,#121414_75%,#121414_100%)] bg-[length:4px_4px] absolute inset-0 opacity-30 pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto text-secondary">
+<div class="md:col-span-1 mb-stack-lg md:mb-0">
+<div class="font-title-lg text-title-lg font-bold text-on-surface mb-stack-sm">
+                    AUTO-PEDIA
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 AUTO-PEDIA ENCYCLOPEDIA. ENGINEERED FOR PRECISION.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-sm md:justify-end">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Editorial Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Brand Partnerships</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary-fixed-dim underline transition-all opacity-80 hover:opacity-100" href="#">Archive</a>
+</div>
+</div>
+</footer>
+</body></html>
